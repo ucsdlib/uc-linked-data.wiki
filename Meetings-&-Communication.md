@@ -25,6 +25,4 @@
 
 # Communication 
 UC Linked Data Project Group members use these communication methods (as appropriate):
-- Regular calls 
-- Github Issues on this repository for work-specific discussions or questions ...
-- This Github Wiki for meeting notes & other documentation ...
+TBD at kickoff meeting
