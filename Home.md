@@ -12,7 +12,8 @@
 - UCSC: Rachel Jaffe, Metadata Librarian, jaffer@ucsc.edu - ([@rmjaffe](https://github.com/rmjaffe))
 
 
-## [Meetings & Communication](https://github.com/ucsdlib/uc-linked-data/wiki/Meetings)
+## Meetings & Communication
+[Schedule, agendas, call information, etc.](https://github.com/ucsdlib/uc-linked-data/wiki/Meetings)
 
 ## Workplan 
 TBD
