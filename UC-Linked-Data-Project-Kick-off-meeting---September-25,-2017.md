@@ -1,4 +1,4 @@
-# UC Linked Data Project Kick-off Call
+# UC Linked Data Project Kick-off meeting
 Monday 25 September 2017, 1:00:00 pm PST
 ---
 * *Notetaker:*  
