@@ -1,7 +1,7 @@
 # UC Linked Data Project Group Meetings
 
 ## Meeting Agenda / Notes
-- [Monday, 25 September 2017, 1:00pm PST](2017-09-25.md)
+- [Kick-off call - Monday, 25 September 2017, 1:00pm PST](https://github.com/ucsdlib/uc-linked-data/wiki/UC-Linked-Data-Project-Kick-off-meeting---September-25,-2017)
 
 ## Call Information (using Zoom)
 - Join from PC, Mac, Linux, iOS or Android:  https://ucsd.zoom.us/j/238226258
