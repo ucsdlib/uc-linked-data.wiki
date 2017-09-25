@@ -7,7 +7,7 @@
 - UCB: Haiqing Lin, Head of Technical Services, East Asian Library, hlin@library.berkeley.edu
 - UCD: Carl Stahmer, Director of Data and Digital Scholarship, cstahmer@ucdavis.edu ([@cstahmer](https://github.com/cstahmer))
 - UCLA: Kevin Balster, ERM/Cont. Resources Metadata Librarian, Cataloging & Metadata Center, kbalster@library.ucla.edu
-- UCR:  Noah Geraci, Digital Assets Metadata Librarian, noah.geraci@ucr.edu, ([@ngeraci](https://github.com/ngeraci)) 
+- UCR:  Noah Geraci, Digital Assets Metadata Librarian, noah.geraci@ucr.edu ([@ngeraci](https://github.com/ngeraci)) 
 - UCSB: Chrissy Rissmeyer, Coordinator for Digital Content /Metadata Librarian, crissmeyer@ucsb.edu ([@chrissyrissmeyer](https://github.com/chrissyrissmeyer))
 - UCSC: Rachel Jaffe, Metadata Librarian, jaffer@ucsc.edu ([@rmjaffe](https://github.com/rmjaffe))
 
