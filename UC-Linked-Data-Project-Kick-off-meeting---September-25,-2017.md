@@ -54,5 +54,24 @@ Arwen Hutt, Chrissy Rissmeyer, Carl Stahmer, Haiqing Lin, Rachel Jaffee, Kathryn
 ---
 
 ## Notes
+* Logistics:
+    * Meetings - start with bi-weekly 1 hour meeting, record calls and upload to GitHub.  Date/time tbd.
+    * GitHub - information gathering and discussion. Public.
+    * Slack - discussion, team and channel tbd.  UCTech would be first choice (if it's a paid instance).
+    * Email list not needed
+* Workplan:
+    * Start with gathering documents and projects in GitHub issues
+    * At our next meeting we will talk more about whether there is specific information about documents or projects that we want to call out or be sure to record.
+* UC DLF - Would be good to do something, whether it's an update, a version of webinar content, and/or a discussion based session to get feedback on work so far (use cases).  See if we can get a spot with some flexibility about exactly what we do.   
 *  [Linked data in action examples](https://docs.google.com/document/d/1IF80HofbWh7iK5Oxh5vfFSmHs7MEw49rr4t0LebNWOA/edit) (compiled by Arwen Hutt, Matt Critchlow, and Chrissy Rissmeyer in 2016)
+
 ## Action Items
+* Get everyone set up in GitHub
+* Start adding projects, documents, etc. to "Issues"
+* Doodle poll for regular meeting scheduling
+* Clarification on timeline for report and 
+* Find out if UC Tech Slack team a paid instance
+* Draft UC DLF proposal 
+* Look at DOC timelines - see if we need any adjustments for integrating/including feedback from UC DLF session.
+* Draft rough timeline for work areas
+* 
