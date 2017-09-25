@@ -54,5 +54,5 @@ Arwen Hutt, Chrissy Rissmeyer, Carl Stahmer, Haiqing Lin, Rachel Jaffee, Kathryn
 ---
 
 ## Notes
-*  [Linked data in action examples](https://docs.google.com/document/d/1IF80HofbWh7iK5Oxh5vfFSmHs7MEw49rr4t0LebNWOA/edit) (compiled in 2016 by Arwen Hutt, Matt Critchlow, and Chrissy Rissmeyer)
+*  [Linked data in action examples](https://docs.google.com/document/d/1IF80HofbWh7iK5Oxh5vfFSmHs7MEw49rr4t0LebNWOA/edit) (compiled by Arwen Hutt, Matt Critchlow, and Chrissy Rissmeyer in 2016)
 ## Action Items
