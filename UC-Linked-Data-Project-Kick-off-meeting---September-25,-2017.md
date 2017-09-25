@@ -32,6 +32,7 @@ Or Skype for Business (Lync): https://ucsd.zoom.us/skype/238226258
 
 ---
 ## Attendees
+Arwen Hutt, Chrissy Rissmeyer, Carl Stahmer, Haiqing Lin, Rachel Jaffee, Kathryn Stine, Noah Geraci
 
 ## Agenda
 * Introductions
