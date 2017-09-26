@@ -66,12 +66,12 @@ Arwen Hutt, Chrissy Rissmeyer, Carl Stahmer, Haiqing Lin, Rachel Jaffee, Kathryn
 *  [Linked data in action examples](https://docs.google.com/document/d/1IF80HofbWh7iK5Oxh5vfFSmHs7MEw49rr4t0LebNWOA/edit) (compiled by Arwen Hutt, Matt Critchlow, and Chrissy Rissmeyer in 2016)
 
 ## Action Items
-* Get everyone set up in GitHub
+* Get everyone set up in => GitHub https://github.com/ucsdlib/uc-linked-data/issues/3
+* Set up slack channel => https://github.com/ucsdlib/uc-linked-data/issues/2 
 * Start adding projects, documents, etc. to "Issues"
-* Doodle poll for regular meeting scheduling
-* Clarification on timeline for report and 
-* Find out if UC Tech Slack team a paid instance
+* Doodle poll for regular meeting scheduling 
 * Draft UC DLF proposal 
-* Look at DOC timelines - see if we need any adjustments for integrating/including feedback from UC DLF session.
-* Draft rough timeline for work areas
-* 
+* Look at DOC timelines - 
+    * see if we need any adjustments for integrating/including feedback from UC DLF session.
+    * clarification on charge 
+* Draft rough timeline for work
