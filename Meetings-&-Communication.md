@@ -2,9 +2,27 @@
 
 ## Meeting Agenda / Notes
 - [Kick-off call - Monday, 25 September 2017, 1:00pm PST](https://github.com/ucsdlib/uc-linked-data/wiki/UC-Linked-Data-Project-Kick-off-meeting---September-25,-2017)
+- [Meeting 2017-10-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-October-2017)
+- [Meeting 2017-10-27](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-27-October-2017)
+- [Meeting 2017-11-10](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-10-November-2017)
+- [Meeting 2017-11-24](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-24-November-2017)
+- [Meeting 2017-12-8](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-December-2017)
+- [Meeting 2017-12-22](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-22-December-2017)
+- [Meeting 2018-01-12](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-12-January-2017)
+- [Meeting 2018-01-26](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-26-January-2017)
+- [Meeting 2018-02-09](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-9-February-2017)
+- [Meeting 2018-02-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-February-2017)
+
+# Communication
+- Regular Zoom meetings scheduled for 1pm the first and 3rd Friday of each month (call info below)
+- #linked-data-group channel in the uctech.slack.com
+- GitHub issues
 
 ## Call Information (using Zoom)
+- 
 - Join from PC, Mac, Linux, iOS or Android:  https://ucsd.zoom.us/j/238226258
+<details>
+```
 - Or iPhone one-tap (US): +16465588656,,238226258#  or +16699006833,,238226258# 
 - Or Telephone:
     - Dial: +1 646 558 8656  or +1 669 900 6833 
@@ -22,7 +40,5 @@
     - Meeting ID: 238 226 258
     - SIP: 238226258@zoomcrc.com
 - Or Skype for Business (Lync): https://ucsd.zoom.us/skype/238226258
-
-# Communication 
-UC Linked Data Project Group members use these communication methods (as appropriate):
-TBD at kickoff meeting
+```
+</details>
