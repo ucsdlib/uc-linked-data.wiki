@@ -1,6 +1,6 @@
 # UC Linked Data Project Group
 ## Charge
-[Final Charge](https://github.com/ucsdlib/uc-linked-data/blob/master/Linked%20Data%20Charge%20-%20Final%202017.pdf)
+[Final Charge](https://github.com/ucsdlib/uc-linked-data/blob/master/files/Linked%20Data%20Charge%20-%20Final%202017.pdf)
 ## Membership:
 - UCSD: Arwen Hutt, Head of Digital Object Metadata Management, (chair) ahutt@ucsd.edu ([@arwenhutt](https://github.com/arwenhutt))
 - CDL: Kathryn Stine, Manager, Digital Content Development and Strategy, kathryn.stine@ucop.edu ([@katstine](https://github.com/kbalster))
