@@ -1,6 +1,6 @@
 Friday 13 October 2017, 1:00:00 pm PST
 ---
-* Connection information: Meeting Link https://ucsd.zoom.us/j/238226258 or click `Details` below for more connection information
+* Connection information: Meeting Link https://ucsd.zoom.us/j/809740621 or click `Details` below for more connection information
 
 <details>
 
