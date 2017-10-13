@@ -47,20 +47,29 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ---
 
 ## Notes
-* 
-*
+* Reschedule holiday meetings for alternate Fridays, if not enough people can make it to those then doodle poll
+* UC DLF is expecting to notify everyone in October about proposals
+* Update to DOC by October 23rd
+* UC projects
+    * Create google form to fill out and gather info about projects - @arwenhutt will create an issue and we'll all take a look to determine what we want to ask
+    * Use google form for our campuses and distribute to the other campuses 
+* Use cases 
+    * Focus on use cases related to **benefits for end users** and **management efficiencies**
+    * Labels can be used freely 
+* Timeline - @katstine will start a draft timeline for planning out work (yay!)
 
 ## Action Items from last time
-* Get everyone set up in => GitHub https://github.com/ucsdlib/uc-linked-data/issues/3
+* ~Get everyone set up in => GitHub https://github.com/ucsdlib/uc-linked-data/issues/3~
 * ~Set up slack channel => https://github.com/ucsdlib/uc-linked-data/issues/2~
-* Start adding projects, documents, etc. to "Issues"
+* ~Start adding projects, documents, etc. to "Issues"~
 * ~Doodle poll for regular meeting scheduling~ 
 * ~Draft UC DLF proposal~ 
-* Look at DOC timelines - 
+* Look at DOC timelines 
     * see if we need any adjustments for integrating/including feedback from UC DLF session.
     * clarification on charge 
-* Draft rough timeline for work
+
 
 ## Action Items
-*
-*
+* @katstine Draft rough timeline for work
+* @arwenhutt Draft project survey
+* @chrissyrissmeyer Create use case issues from the use case document mentioned at the kick off meeting
