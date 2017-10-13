@@ -1,6 +1,5 @@
 Friday 13 October 2017, 1:00:00 pm PST
 ---
-* *Notetaker:*  
 * Connection information: Meeting Link https://ucsd.zoom.us/j/238226258 or click `Details` below for more connection information
 
 <details>
@@ -32,12 +31,13 @@ Or Skype for Business (Lync): https://ucsd.zoom.us/skype/238226258
 
 ---
 ## Attendees
-Arwen Hutt, Chrissy Rissmeyer, Carl Stahmer, Haiqing Lin, Rachel Jaffee, Kathryn Stine, Noah Geraci
+Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
-* Logistics
-   - Any issues with GitHub and Slack
+* Updates & Logistics
    - UC DLF proposal submitted
+   - Any issues with GitHub and Slack
+   - Reschedule November meetings (Veteran's day and Thanksgiving) and second December meeting
 * Workplan
    - Identify tasks
    - Timeline
@@ -60,3 +60,7 @@ Arwen Hutt, Chrissy Rissmeyer, Carl Stahmer, Haiqing Lin, Rachel Jaffee, Kathryn
     * see if we need any adjustments for integrating/including feedback from UC DLF session.
     * clarification on charge 
 * Draft rough timeline for work
+
+## Action Items
+*
+*
