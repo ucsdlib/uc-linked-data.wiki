@@ -15,7 +15,6 @@
 ## Meetings & Communication
 [Schedule, agendas, call information, etc.](https://github.com/ucsdlib/uc-linked-data/wiki/Meetings-&-Communication)
 
-## Workplan 
-TBD
+
 
 
