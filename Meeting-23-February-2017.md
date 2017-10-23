@@ -1,20 +1,20 @@
 Friday 23 February 2017, 1:00:00 pm PST
 ---
-* Connection information: Meeting Link https://ucsd.zoom.us/j/238226258 or click `Details` below for more connection information
+* Connection information: Meeting Link https://ucsd.zoom.us/j/809740621 or click `Details` below for more connection information
 
 <details>
 
 ```
-Or iPhone one-tap (US): +16465588656,,238226258# or +16699006833,,238226258#
-Or Telephone:
-
-    Dial: +1 646 558 8656 or +1 669 900 6833
-    Meeting ID: 238 226 258
-    International numbers available: https://ucsd.zoom.us/zoomconference?m=aOM-tUM74ksFW9TegRXjVAdY80jz0Vvu
+Or iPhone one-tap :
+    US: +16699006833,,809740621#  or +16465588656,,809740621# 
+Or Telephone：
+    Dial(for higher quality, dial a number based on your current location)：
+        US: +1 669 900 6833  or +1 646 558 8656 
+    Meeting ID: 809 740 621
+    International numbers available: https://ucsd.zoom.us/zoomconference?m=4XKvuxn9RQAbkNjqSSEZrj7c1PCfOLKF
 
 Or an H.323/SIP room system:
-
-    H.323:
+    H.323: 
         162.255.37.11 (US West)
         162.255.36.11 (US East)
         221.122.88.195 (China)
@@ -22,10 +22,14 @@ Or an H.323/SIP room system:
         213.19.144.110 (EMEA)
         202.177.207.158 (Australia)
         209.9.211.110 (Hong Kong)
-    Meeting ID: 238 226 258
-    SIP: 238226258@zoomcrc.com
+        64.211.144.160 (Brazil)
+        69.174.57.160 (Canada)
+    Meeting ID: 809 740 621
 
-Or Skype for Business (Lync): https://ucsd.zoom.us/skype/238226258 
+    SIP: 809740621@zoomcrc.com
+
+Or Skype for Business (Lync):
+    https://ucsd.zoom.us/skype/809740621
 ```
 </details>
 
