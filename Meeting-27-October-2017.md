@@ -40,8 +40,10 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ## Agenda
 * Updates
 * Discussion
+    * Project survey
+    * Timeline
 * Questions, Comments, Issues
-* Confirm Next Call
+* Confirm Next Call: November 3, 2017
 
 ---
 
@@ -50,8 +52,10 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 *
 
 ## Action Items from last time
-* 
-* 
+* @katstine Draft rough timeline for work 
+* ~@arwenhutt Draft project survey~
+* @chrissyrissmeyer Create use case issues from the use case document mentioned at the kick off meeting
+
 
 ## Action Items
 *
