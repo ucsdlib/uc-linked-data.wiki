@@ -45,8 +45,9 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 * Confirm Next Call
 
 ---
+## Notes 
+[**meeting recording** \> uc-linked-data/files/2017-10-13 13.00.59 UC Linked Data Project regular meeting.m4a](https://github.com/ucsdlib/uc-linked-data/blob/master/files/2017-10-13%2013.00.59%20UC%20Linked%20Data%20Project%20regular%20meeting.m4a)
 
-## Notes
 * Reschedule holiday meetings for alternate Fridays, if not enough people can make it to those then doodle poll
 * UC DLF is expecting to notify everyone in October about proposals
 * Update to DOC by October 23rd
