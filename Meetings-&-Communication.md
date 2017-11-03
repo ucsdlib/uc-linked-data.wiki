@@ -3,7 +3,7 @@
 ## Meeting Agenda / Notes
 - [Kick-off call - Monday, 25 September 2017, 1:00pm PST](https://github.com/ucsdlib/uc-linked-data/wiki/UC-Linked-Data-Project-Kick-off-meeting---September-25,-2017)
 - [Meeting 2017-10-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-October-2017)
-- [Meeting 2017-10-27](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-27-October-2017)
+- ~Meeting 2017-10-27~ Meeting canceled 
 - [Meeting 2017-11-03](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-3-November-2017)
 - [Meeting 2017-11-17](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-17-November-2017)
 - [Meeting 2017-12-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-December-2017)
