@@ -39,6 +39,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 
 ## Agenda
 * Updates
+    * UC-DLF proposal
 * Discussion
     * Finalize [project survey questions](https://docs.google.com/document/d/1UvCN4JKx_rPUmocaIoqQR6aOnAd0ncymJxWqVFKy8m8/edit#)
     * [Project timeline](https://github.com/ucsdlib/uc-linked-data/issues/12)
