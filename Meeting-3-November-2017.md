@@ -40,8 +40,10 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ## Agenda
 * Updates
 * Discussion
+    * Finalize project survey questions
+    * Project timeline
 * Questions, Comments, Issues
-* Confirm Next Call
+* Confirm Next Call November 17th
 
 ---
 
