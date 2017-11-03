@@ -40,8 +40,8 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ## Agenda
 * Updates
 * Discussion
-    * Finalize project survey questions
-    * Project timeline
+    * Finalize [project survey questions](https://docs.google.com/document/d/1UvCN4JKx_rPUmocaIoqQR6aOnAd0ncymJxWqVFKy8m8/edit#)
+    * [Project timeline](https://github.com/ucsdlib/uc-linked-data/issues/12)
 * Questions, Comments, Issues
 * Confirm Next Call November 17th
 
@@ -52,8 +52,10 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 *
 
 ## Action Items from last time
-* 
-* 
+* ~@katstine Draft rough timeline for work~
+* ~@arwenhutt Draft project survey~
+* ~@chrissyrissmeyer Create use case issues from the use case document mentioned at the kick off meeting~
+
 
 ## Action Items
 *
