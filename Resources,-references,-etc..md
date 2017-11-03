@@ -1,4 +1,4 @@
-* UC Shared ILS Working Group]() - link?
+* UC Shared ILS Working Group - link?
 * [UC Libraries DAMS Technology Project](https://wiki.library.ucsf.edu/display/UCLDTP/UC+Libraries+DAMS+Technology+Project+Home) - Includes their [Final Report](https://wiki.library.ucsf.edu/display/UCLDTP/UC+Libraries+DAMS+Technology+Project+Home#UCLibrariesDAMSTechnologyProjectHome-FinalReport)
 * [UC Shared Fedora Development Working Group Charge](https://docs.google.com/document/d/1VaQESKuBgr28RQ1ErDb7KFAsWjDBHPw0SbqBbLla0tI)
 * [OCLC Linked Data Research](http://www.oclc.org/research/themes/data-science/linkeddata.html) - includes results of a linked data survey they conducted in 2014-2015
