@@ -35,7 +35,7 @@ Or Skype for Business (Lync):
 
 ---
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
+Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
 * Updates
@@ -49,15 +49,40 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ---
 
 ## Notes
-* 
-*
+* Discussed project survey and updated draft.  Next steps:
+    * Put into google form
+    * Test out with our own projects to identify any other edits needed 
+    * Finalize at our meeting on the 17th
+    * Distribute around the 17th
+    * Send a reminder the 27th/28th (?)
+    * Close date of December 1st (or was it the 8th?) 
+* For distribution of the survey, we can do a combined approach of sending to individual contacts and to broader UC wide list or lists.  Ask our DOC contact about best broad distribution options.
+
+* Timeline looks good, discussed the relationship between identifying the use cases and the infrastructure components and switching the order of those.  
+
+* For infrastructure, we'll probably by necessity have to be fairly high level.
+
+* Shared ILS group
+    * Their next deliverable is in 5-6 months
+    * Loose monitoring for now, maybe reach out to them later to discuss and get feedback on relevant use cases
+
+* Gathering links to papers and other resources - create a wiki page to add them too for now
+
 
 ## Action Items from last time
-* ~@katstine Draft rough timeline for work~
-* ~@arwenhutt Draft project survey~
-* ~@chrissyrissmeyer Create use case issues from the use case document mentioned at the kick off meeting~
+* @katstine ~Draft rough timeline for work~
+* @arwenhutt ~Draft project survey~
+* @chrissyrissmeyer ~Create use case issues from the use case document mentioned at the kick off meeting~
 
 
 ## Action Items
-*
-*
+Before next meeting:
+* @arwenhutt survey set up in google forms
+* All - fill out survey to see if there are any other changes we want to make before distributing
+* @arwenhutt contact Beth about distribution options for survey
+* @arwenhutt ~set up wiki page for papers and resources~
+
+Ongoing:
+* All - add papers and resource links to wiki page
+* All - add use cases to issues
+    
