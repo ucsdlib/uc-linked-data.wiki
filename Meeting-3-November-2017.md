@@ -49,6 +49,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer, Carl S
 ---
 
 ## Notes
+[**meeting recording** \> uc-linked-data/files/2017-11-03 UC Linked Data Project meeting.m4a](https://github.com/ucsdlib/uc-linked-data/blob/master/files/2017-11-03%20UC%20Linked%20Data%20Project%20meeting.m4a)
 * Discussed project survey and updated draft.  Next steps:
     * Put into google form
     * Test out with our own projects to identify any other edits needed 
