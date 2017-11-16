@@ -33,12 +33,16 @@ Or Skype for Business (Lync):
 ```
 </details>
 ---
+
 ## Attendees
 Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
 * Updates
 * Discussion
+    * Finalize survey https://github.com/ucsdlib/uc-linked-data/issues/11
+         * Distribution & schedule
+    * Timeline sharing/linking/permissions? 
 * Questions, Comments, Issues
 * Confirm Next Call
 
@@ -49,8 +53,14 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 *
 
 ## Action Items from last time
-* 
-* 
+* @arwenhutt ~survey set up in google forms~
+* All - fill out survey to see if there are any other changes we want to make before distributing
+* @arwenhutt contact Beth about distribution options for survey
+* @arwenhutt ~set up wiki page for papers and resources~
+
+Ongoing:
+* All - add papers and resource links to wiki page
+* All - add use cases to issues
 
 ## Action Items
 *
