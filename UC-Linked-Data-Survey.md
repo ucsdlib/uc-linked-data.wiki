@@ -11,7 +11,7 @@ If so - please tell us about it!
 ---
 
 
-### Frequently Asked (or at least Thought) Questions about Surveys
+### Frequently Asked (or Wondered) Questions about Surveys
 
 
 **"A question/answer doesn't make sense or isn't relevant."**
