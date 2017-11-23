@@ -20,6 +20,7 @@ With the objective to: "Develop a deeper understanding within the UC Libraries o
 ## Meetings & Communication
 [Schedule, agendas, call information, etc.](https://github.com/ucsdlib/uc-linked-data/wiki/Meetings-&-Communication)
 
+If you need to get in touch with us, feel free to email, reach out to us here, or on the [UC Tech Slack](https://uctech.slack.com).
 
 
 
