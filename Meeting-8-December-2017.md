@@ -41,7 +41,6 @@ Unable to attend: Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
  
 
 ## Agenda & Notes
-* Updates
 * Discussion
     * Additional distribution of survey
         * UCTech slack #library channel
@@ -54,8 +53,6 @@ Unable to attend: Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
         * Set up framework for report (table of contents, etc.)
         * Ideas for webinar structure, topics, etc.
         * Infrastructure - probably better to wait until January/after OCLC and exLibris share more details about services and tools they are offering
-
-* Questions, Comments, Issues
 * Confirm Next Call 
     * scheduling an additional call next Friday since most probably won't be able to attend the December 22nd call
 
@@ -67,3 +64,4 @@ Unable to attend: Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
 ## Action Items
 * @arwenhutt create issues for the tasks discussed
 * Everyone claim a task to work on 
+* @arwenhutt will send out an appointment for another meeting next Friday
