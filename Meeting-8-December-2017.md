@@ -35,14 +35,15 @@ Or Skype for Business (Lync):
 
 ---
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Haiqing Lin, Carl Stahmer, Kathryn Stine
+Kevin Balster, Noah Geraci, Arwen Hutt, Haiqing Lin, Carl Stahmer, Kathryn Stine, Chrissy Rissmeyer
 
-Unable to attend: Rachel Jaffee, Chrissy Rissmeyer
+Unable to attend: Rachel Jaffee
 
 ## Agenda
 * Updates
 * Discussion
-    * additional distribution of survey
+    * Additional distribution of survey
+    * Identifying tasks
 * Questions, Comments, Issues
 * Confirm Next Call
 
