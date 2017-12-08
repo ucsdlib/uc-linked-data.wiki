@@ -56,7 +56,7 @@ Absent: Haiqing Lin, Carl Stahmer
 ## Action Items from last time
 * @arwenhutt ~survey set up in google forms~
 * All - fill out survey to see if there are any other changes we want to make before distributing
-* @arwenhutt contact Beth about distribution options for survey
+* @arwenhutt ~contact Beth about distribution options for survey~
 * @arwenhutt ~set up wiki page for papers and resources~
 
 Ongoing:
@@ -64,5 +64,5 @@ Ongoing:
 * All - add use cases to issues
 
 ## Action Items
-*
-*
+* @arwenhutt Email Beth with finalized survey
+* Get the survey sent out!
