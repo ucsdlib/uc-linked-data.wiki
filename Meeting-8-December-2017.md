@@ -35,28 +35,35 @@ Or Skype for Business (Lync):
 
 ---
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Haiqing Lin, Carl Stahmer, Kathryn Stine, Chrissy Rissmeyer
+Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer
 
-Unable to attend: Rachel Jaffee
+Unable to attend: Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
+ 
 
-## Agenda
+## Agenda & Notes
 * Updates
 * Discussion
     * Additional distribution of survey
+        * UCTech slack #library channel
     * Identifying tasks
+        * Identify UC Library strategic priorities relevant to LD work @ngeraci (@cstahmer will share the COUL priorities doc)
+        * Notable definitions @cstahmer
+        * Identify large scale LD examples - one method would be to share the survey with selected external people and ask them to fill it out
+        * Preliminary review of survey responses and thoughts on how to approach analysis @kbalster
+        * More use cases (maybe x2)
+        * Set up framework for report (table of contents, etc.)
+        * Ideas for webinar structure, topics, etc.
+        * Infrastructure - probably better to wait until January/after OCLC and exLibris share more details about services and tools they are offering
+
 * Questions, Comments, Issues
-* Confirm Next Call
+* Confirm Next Call 
+    * scheduling an additional call next Friday since most probably won't be able to attend the December 22nd call
 
----
-
-## Notes
-* 
-*
 
 ## Action Items from last time
-* 
-* 
+* @arwenhutt ~Email Beth with finalized survey~
+* ~Get the survey sent out!~
 
 ## Action Items
-*
-*
+* @arwenhutt create issues for the tasks discussed
+* Everyone claim a task to work on 
