@@ -6,12 +6,32 @@ Below is a running list of commonly used terms/slang/etc. and definitions.  Plea
 
 **BIBFRAME:** Short for Bibliographic Framework—a data model created for bibliographic description. The design of BIBFRAME began in 2011 through a partnership between the Library of Congress and Zepheira. BIBFRAME’s goals include the replacement of MARC encoding standards with methods that integrate Linked Data principles in order to make bibliographic data more useful both within the library professional community and to the world at large.
 
+**Controlled Vocabulary:** [Semantic Web community definition from W3C] Carefully selected sets of terms that are used to describe units of information; used to create taxonomies, thesauri and ontologies. In traditional settings the terms in the controlled vocabularies are words or phrases, in a linked data setting then they are normally assigned unique identifiers (URIs) which in turn link to descriptive phrases.
+
+**Comma Separated Values (CSV):** A tabular data format in which columns of information are separated by comma characters. CSV files are a non-proprietary format and are considered 3-star data on the 5-star scale.
+
+**CURIEs:** Compact URI expressions (CURIEs) are an RDFa approach for shortening URIs.
+
 **Crosswalk:** The process of migration data from one serialized form to another.
+
+**Data Cloud:** also called the Linked Data Cloud, is a visual representation of datasets published as Linked Data. Many academic institutions republish data from their respective governments as Linked Data, often enhancing the representation in the process.
+
+**Dereferenceable URI:** When an HTTP client can look up a URI using the HTTP protocol and retrieve a description of the resource, it is called a dereferenceable URI. Dereferenceable URIs applies to URIs that are used to identify classic HTML documents and URIs that are used in the Linked Data context [COOL-SWURIS] to identify real-world objects and abstract concepts.
 
 **Disambiguate:**  A process directed at distinguishing between distinct entities.
 Graph:  A graph is data arrangement that consist of nodes (objects) connected to each other via edges (relationships).  A family tree is a common example of a graph where the persons represents nodes (John, Jane, etc.) and relationships represent edges (child, parent, etc.).
 
+**DCMI:** The Dublin Core Metadata Initiative https://www.w3.org/TR/ld-glossary/#dublin-core-metadata-initiative.
+
+**Entity:** In the sense of an entity-attribute-value model, an entity is synonymous with the Subject of an RDF Triple.
+
 **Five Star Linked Open Data:** An incremental framework for deploying data. Tim Berners-Lee, the inventor of the Web and initiator of the Linked Data project, suggested a 5 star deployment scheme for Linked Open Data. The 5 Star Linked Data system is cumulative. Each additional star presumes the data meets the criteria of the previous step(s). 5 Star Linked Open Data includes an Open License (expression of rights) and assumes publications on the public Web.Organizations may elect to publish 5 Star Linked Data, without the word "open", implying that the data does not include an Open License (expression of rights) and does not imply publication on the public Web. The 5 stars are: 1) Publish data on the Web in any format (e.g., PDF, JPEG) accompanied by an explicit Open License (expression of rights); 2) Publish structured data on the Web in a machine-readable format (e.g., XML); 3) Publish structured data on the Web in a documented, non-proprietary data format (e.g., CSV, KML); 4) Publish structured data on the Web as RDF (eg Turtle, RDFa, JSON-LD, SPARQL); and 5) In your RDF, have the identifiers be links (URLs) to useful data sources.
+
+**Graph [database]:** A collection of objects (represented by "nodes") any of which may be connected by links between them. This contrasts with relational databases that, with the aid of relational database management systems, permit managing the data without imposing implementation aspects like physical record chains. Graph databases, by design, allow simple and fast retrieval of complex hierarchical structures that are difficult to model in relational systems. 
+
+**Inference:** Inference is the process of deriving logical conclusions from a set of starting assumptions. Using Linked Data, existing relationships are modeled as a set of (named) relationships between resources. Linked Data helps humans and machines to find new relationships through automatic procedures that generate new relationships based on the data and based on some additional information in the form of a vocabulary.
+
+**International Organization for Standards (ISO):** Refers to a network of the national standards institutes of over 160 countries that cooperate to define international standards. It defines many standards including, in the linked data context, formats for dates and currency.
 
 **International Resource Identifier (IRI):**  An IRI is a version of a URI that is encoded in a form that can render international characters.
 
