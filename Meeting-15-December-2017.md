@@ -40,13 +40,17 @@ Or Skype for Business (Lync):
 ## Attendees
 Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
  
+Absent:
+Kathryn Stine
 
 ## Agenda & Notes
 * Discussion
-    * Survey responses - enough or should we "extend"?
+    * Survey responses - 
+        * extend till first week of January
+        * everyone should distribute to anyone they think may have been missed in the first pass, @arwenhutt will put on UCTech slack, @kbalster will share with the Shared Cataloging Program, @chrissyrissmeyer will ping the Digital Repository Metadata CKG
     * Issues created https://github.com/ucsdlib/uc-linked-data/projects/2
 * Next Call 
-    * Who's available?  Cancel?
+    * Only a couple of people are out next Friday
 
 ## Action Items from last time
 * ~@arwenhutt create issues for the tasks discussed~
