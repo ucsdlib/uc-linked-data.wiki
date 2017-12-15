@@ -43,7 +43,7 @@ If so - please tell us about it!
 
 **"I’m out of the office for a few weeks, when’s the last day I can fill the survey out?"**
 
-> We plan to start compiling and analyzing the information December 15th, so responses received by then would be most helpful.  
+> We plan to start compiling and analyzing the information January 5th, so responses received by then would be most helpful.  
 
 
 ## Thank you!
