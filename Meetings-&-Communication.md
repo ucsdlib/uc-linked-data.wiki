@@ -7,6 +7,7 @@
 - [Meeting 2017-11-03](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-3-November-2017)
 - [Meeting 2017-11-17](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-17-November-2017)
 - [Meeting 2017-12-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-December-2017)
+- [Meeting 2017-12-15](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-15-December-2017)
 - [Meeting 2017-12-22](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-22-December-2017)
 - [Meeting 2018-01-12](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-12-January-2017)
 - [Meeting 2018-01-26](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-26-January-2017)
