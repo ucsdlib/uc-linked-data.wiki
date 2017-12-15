@@ -1,7 +1,7 @@
 How does linked data support [UC Libraries vision and priorities](http://libraries.universityofcalifornia.edu/about/vision-and-priorities)?
 
 ### Vision
-"Agile, focused, efficient, and _data-driven_, the UC libraries will be leaders in providing the broadest access to the world’s knowledge and in developing innovative services, strategies, and technological systems that promote discovery and preserve knowledge."
+"Agile, focused, efficient, and _data-driven_, the UC libraries will be leaders in providing the broadest access to the world’s knowledge and in developing _innovative services, strategies, and technological systems_ that promote discovery and preserve knowledge."
 
 ### Mission
 "The UC libraries provide information resources and services to UC faculty, students, and staff in direct support of the University of California’s teaching, learning, research, patient care, and public service goals by:
