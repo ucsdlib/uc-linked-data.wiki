@@ -3,6 +3,7 @@ Friday 15 December 2017, 1:00:00 pm PST
 * Connection information: Meeting Link https://ucsd.zoom.us/j/704729114 or click `Details` below for more connection information
 
 <details>
+
 ```
 Join from PC, Mac, Linux, iOS or Android: https://ucsd.zoom.us/j/704729114
 
