@@ -44,7 +44,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin
 ## Agenda & Notes
 * Discussion
     * Survey responses - enough or should we "extend"?
-    * Issues created 
+    * Issues created https://github.com/ucsdlib/uc-linked-data/projects/2
 * Next Call 
     * Who's available?  Cancel?
 
