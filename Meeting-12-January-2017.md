@@ -38,8 +38,25 @@ Or Skype for Business (Lync):
 Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
-* Updates
-    * Tasks in progress
+* Updates/discussion
+    * Survey results
+        * started adding a new tab identifying functional areas, technologies, etc. and another tab looking at relationship to areas of charges
+        * big stand outs are improving authority management (local and community), work in digital repositories, and work in ILS', LD readiness (BIBFRAME especially)
+        * what we want to do with the survey results?  snapshots for DOC, relate to webinars
+        * action item: draft of snapshots before birds of a feather so that we can share there and get questions
+        * action item: contact some of the institutions/projects that haven't responded (snac, artist books, merced, irvine, san francisco) - send link and share draft of snapshots 
+    * Strategic priorities identification 
+    * Webinars
+        * About an hour long probably
+        * action item: Chrissy will share documentation on running (will help in assigning roles) 
+        * action item: document for drafting ideas
+        * action item: draft outline for structure
+        * action item: figure out how we want to host it, check in with DOC maybe? (UCSB has zoom permissions for that)
+        * action item: start looking at scheduling
+        * action item: question to DOC about webinars and timing 
+
+
+
 * Confirm Next Call
 
 ---
