@@ -39,8 +39,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 
 ## Agenda
 * Updates
-* Discussion
-* Questions, Comments, Issues
+    * Tasks in progress
 * Confirm Next Call
 
 ---
