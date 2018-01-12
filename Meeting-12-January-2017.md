@@ -48,13 +48,15 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
     * Strategic priorities identification 
     * Webinars
         * About an hour long probably
+        * One webinar, or the BoF, could be overview of the use case analysis
         * action item: Chrissy will share documentation on running (will help in assigning roles) 
         * action item: document for drafting ideas
         * action item: draft outline for structure
         * action item: figure out how we want to host it, check in with DOC maybe? (UCSB has zoom permissions for that)
         * action item: start looking at scheduling
-        * action item: question to DOC about webinars and timing 
-
+        * action item: question to DOC about webinars, what do they want us to focus on (related is the timing)
+    * DLF presentation
+        * content: overview of charge, analysis of survey results, discussion
 
 
 * Confirm Next Call
