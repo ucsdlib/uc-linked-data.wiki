@@ -3,7 +3,7 @@ How does linked data support [UC Libraries vision and priorities](http://librari
 ### Draft
 Creating, maintaining and sharing linked data directly supports the UC libraries vision of data-driven organizations leading development of innovative services, strategies and systems. Linked data work seeks to fulfill the mission of enabling seamless, networked discovery and access and managing the building blocks and products of scholarship and research in direct support of the University of California’s teaching, learning, research, patient care, and public service goals. It also opens a range of opportunities for leadership and participation in national and global partnerships that inform and shape the future of libraries and scholarly communications.
 
-##Vision, mission and priorities
+## Vision, mission and priorities
 ### Vision
 "Agile, focused, efficient, and **data-driven**, the UC libraries will be leaders in providing the broadest access to the world’s knowledge and in developing **innovative services, strategies, and technological systems** that promote discovery and preserve knowledge."
 
