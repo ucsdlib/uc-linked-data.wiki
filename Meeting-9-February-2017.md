@@ -53,6 +53,10 @@ Updates:
 * UC-DLF: All project team members planning to attend UC-DLFx BOF have been added to Sched (thanks Noah!)
 * Survey Analysis: Rachel, Kathryn, and Kevin have been really digging into survey analysis [see Issue #17](https://github.com/ucsdlib/uc-linked-data/issues/17)  (also pulling in some Google provided info when possible)
    * Rachel has been digging into those fields that lead to more quantitative analysis: https://docs.google.com/document/d/1DPMtKI_jzyZihZMb-QTyPi3xyZjvY0b228QxB2Z4Mvo/edit
+      * Might be of interest to further analyze within each category (e.g., what aspects are Metadata Services working on?)
+      * Where is there overlap?
+   * Help to identify trends, but also more opportunities systemwide.
+   * Kathryn has been working to identify themes within goals and identifying potential needs
 
 
 ## Action Items from last time
