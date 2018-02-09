@@ -46,9 +46,14 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ---
 
 ## Notes
-* Arwen sent Beth proposed outline for webinars and timeline for feedback from both Beth and DOC. They like the idea of the report coming first, followed by the webinars. Beth suggested reaching out again when we get ready to schedule webinars because DOC has a webinar approach that might make things easier. DOC will discuss content of webinars at next meeting and will have more feedback for us in March. 
-* 
-*
+Updates:
+* Webinar: Arwen sent Beth proposed outline for webinars and timeline for feedback from both Beth and DOC. They like the idea of the report coming first, followed by the webinars. Beth suggested reaching out again when we get ready to schedule webinars because DOC has a webinar approach that might make things easier. DOC will discuss content of webinars at next meeting and will have more feedback for us in March. 
+   * Google doc outline has been shared directly with DOC, so be mindful if you add comment there
+   * Can also add comments to GitHub ticket
+* UC-DLF: All project team members planning to attend UC-DLFx BOF have been added to Sched (thanks Noah!)
+* Survey Analysis: Rachel, Kathryn, and Kevin have been really digging into survey analysis. 
+   * Rachel has been digging into those fields that lead to more quantitative analysis (also pulling in some Google provided info when possible)
+
 
 ## Action Items from last time
 * 
