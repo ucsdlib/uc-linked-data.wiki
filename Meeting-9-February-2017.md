@@ -68,6 +68,7 @@ Updates:
 * 
 
 ## Action Items
-* All: Review survey data and provide general gut reaction. What is interesting? How are you perceiving things from where you sit? Share any visuals you create with group in powerpoint.
+* All: Review survey data and provide general gut reaction. What is interesting? How are you perceiving things from where you sit? Share any visuals you create with group in powerpoint (Due Thursday) 
 * Carl: more co-variant survey analysis
-* Arwen: check-in with everyone about BoF planning
+* Arwen: check-in with everyone attending UC-DLFx about BoF planning 
+* Arwen: create charge summary / overview
