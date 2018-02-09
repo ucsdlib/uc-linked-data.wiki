@@ -59,11 +59,15 @@ Updates:
    * Kathryn has been working to identify themes within goals and identifying potential needs
       * Would be awesome to get everyone's gut reaction to the survey responses
    * For BoF: how are survey results resonating with everyone? How does lack of shared infrastructure affect our ability to collaborate with each other?
+* BOF
+   * Right now thinking about sharing high level snapshots of survey, high level themes, use cases (15-20 minutes) followed by group interactions
+   * Good to have some extra visuals prepared just in case of low participation or topic high-jacking
 
 ## Action Items from last time
 * 
 * 
 
 ## Action Items
-* All: Review survey data and provide general gut reaction. What is interesting? How are you perceiving things from where you sit?
+* All: Review survey data and provide general gut reaction. What is interesting? How are you perceiving things from where you sit? Share any visuals you create with group in powerpoint.
 * Carl: more co-variant survey analysis
+* Set up BoF planning check-in
