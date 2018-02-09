@@ -35,7 +35,7 @@ Or Skype for Business (Lync):
 
 ---
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
+Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
 * Updates
@@ -70,4 +70,4 @@ Updates:
 ## Action Items
 * All: Review survey data and provide general gut reaction. What is interesting? How are you perceiving things from where you sit? Share any visuals you create with group in powerpoint.
 * Carl: more co-variant survey analysis
-* Set up BoF planning check-in
+* Arwen: Set up BoF planning check-in
