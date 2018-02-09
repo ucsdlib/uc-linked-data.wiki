@@ -51,8 +51,8 @@ Updates:
    * Google doc outline has been shared directly with DOC, so be mindful if you add comment there
    * Can also add comments to GitHub [Issue #20](https://github.com/ucsdlib/uc-linked-data/issues/20)
 * UC-DLF: All project team members planning to attend UC-DLFx BOF have been added to Sched (thanks Noah!)
-* Survey Analysis: Rachel, Kathryn, and Kevin have been really digging into survey analysis [see Issue #17](https://github.com/ucsdlib/uc-linked-data/issues/17)
-   * Rachel has been digging into those fields that lead to more quantitative analysis (also pulling in some Google provided info when possible): https://docs.google.com/document/d/1DPMtKI_jzyZihZMb-QTyPi3xyZjvY0b228QxB2Z4Mvo/edit
+* Survey Analysis: Rachel, Kathryn, and Kevin have been really digging into survey analysis [see Issue #17](https://github.com/ucsdlib/uc-linked-data/issues/17)  (also pulling in some Google provided info when possible)
+   * Rachel has been digging into those fields that lead to more quantitative analysis: https://docs.google.com/document/d/1DPMtKI_jzyZihZMb-QTyPi3xyZjvY0b228QxB2Z4Mvo/edit
 
 
 ## Action Items from last time
