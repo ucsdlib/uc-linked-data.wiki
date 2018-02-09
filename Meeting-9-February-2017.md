@@ -46,6 +46,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ---
 
 ## Notes
+* Arwen sent Beth proposed outline for webinars and timeline for feedback from both Beth and DOC. They like the idea of the report coming first, followed by the webinars. Beth suggested reaching out again when we get ready to schedule webinars because DOC has a webinar approach that might make things easier. DOC will discuss content of webinars at next meeting and will have more feedback for us in March. 
 * 
 *
 
