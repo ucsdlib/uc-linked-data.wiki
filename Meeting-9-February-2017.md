@@ -55,14 +55,15 @@ Updates:
    * Rachel has been digging into those fields that lead to more quantitative analysis: https://docs.google.com/document/d/1DPMtKI_jzyZihZMb-QTyPi3xyZjvY0b228QxB2Z4Mvo/edit
       * Might be of interest to further analyze within each category (e.g., what aspects are Metadata Services working on?)
       * Where is there overlap?
-   * Help to identify trends, but also more opportunities systemwide.
+   * Help to identify trends, but also more opportunities systemwide. Can tie to our future recommendations to this data.
    * Kathryn has been working to identify themes within goals and identifying potential needs
-
+      * Would be awesome to get everyone's gut reaction to the survey responses
+   * For BoF: how are survey results resonating with everyone? How does lack of shared infrastructure affect our ability to collaborate with each other?
 
 ## Action Items from last time
 * 
 * 
 
 ## Action Items
-*
-*
+* All: Review survey data and provide general gut reaction. What is interesting? How are you perceiving things from where you sit?
+* Carl: more co-variant survey analysis
