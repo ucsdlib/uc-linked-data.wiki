@@ -55,6 +55,10 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
   * goals (slide 12): these goals can be fuzzy, overlap. do we try to reconcile/tease out more precisely, or leave more as-is and use to discuss complications of goals? 
     * particular discussion around meaning of "integrate with outside linked data"
     * shorten labels
+  * limits of our small data set
+  * observations: 
+    * challenges institutional, successes more individual
+    * official and unofficial collaboration within UC system - how do we capture this?
 
 ## Action Items from last time
 * 
