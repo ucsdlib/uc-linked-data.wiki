@@ -49,8 +49,12 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ---
 
 ## Notes
-* 
-*
+* UC DLF presentation:
+  * emphasize this is based on the responses we got (if projects aren't represented, fill out the survey! -- include link)
+  * visualizations: want to avoid any framing of "which campus has the highest score"
+  * goals (slide 12): these goals can be fuzzy, overlap. do we try to reconcile/tease out more precisely, or leave more as-is and use to discuss complications of goals? 
+    * particular discussion around meaning of "integrate with outside linked data"
+    * shorten labels
 
 ## Action Items from last time
 * 
