@@ -61,6 +61,12 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
     * official and unofficial collaboration within UC system - how do we capture this?
     * what can be worked on at the system level that would be most beneficial to campuses?
     * what can we accomplish best as a system, rather than with outside partners?
+  * everybody add things to slides as you feel, don't worry about de-duping 
+  * Arwen can do speaking
+  * facilitating discussion:
+    * breaking out into small groups, report back
+    * we take notes
+  * central goal: letting people know what we're doing, but may gather some more information on use cases, etc. in the process
 
 ## Action Items from last time
 * 
