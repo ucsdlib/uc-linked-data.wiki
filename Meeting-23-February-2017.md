@@ -56,9 +56,11 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
     * particular discussion around meaning of "integrate with outside linked data"
     * shorten labels
   * limits of our small data set
-  * observations: 
+  * observations & questions: 
     * challenges institutional, successes more individual
     * official and unofficial collaboration within UC system - how do we capture this?
+    * what can be worked on at the system level that would be most beneficial to campuses?
+    * what can we accomplish best as a system, rather than with outside partners?
 
 ## Action Items from last time
 * 
