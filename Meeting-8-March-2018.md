@@ -1,0 +1,7 @@
+Primary focus of meeting was debrief from UCDLF
+
+Consensus was that session was more lightly attended that we had anticipated, but that attendance was still good.
+
+It was agreed that the topic that seemed to continually generate the most interest was the topic of shared authority management.  Carl gave a brief overview of the current status of the Project Passage pilot in which OCLC, Cornell, and UC Davis are currently engaged.  Out of this came a good discussion about the pros and cons of working with vendors to provide minting and reconciliation services versus collaborating amongst the UC to provide infrastructure.  Strong take-aways were that we need to keep questions of data ownership and cost in our sights at all times.
+
+The plan for the webinar was also discussed.  Several members of the group indicated surprise that DOC was most interested in a introduction to Linked Data focus.  This led to a discussion of how introduction webinars tend to overly focus on the technology behind linked data (the data model) as opposed to providing real examples of data actually linking.  All members of the group agreed that our webinar should focus on presenting an "introduction to linked data in action" that would educate folks on the underlying architecture through a focus on workflow and user experience.  
