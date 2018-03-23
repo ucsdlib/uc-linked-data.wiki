@@ -40,9 +40,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ## Agenda
 * Updates
 * Discussion
-     * UC DLF presentation and planning
-          * Slide deck https://docs.google.com/presentation/d/1qxHUz7vFkolVc9YHLARxosgqz8ibja3KMl9IL0CsTio/edit?usp=sharing  
-          * Spreadsheet with massaged data used for charts https://docs.google.com/spreadsheets/d/1EEvHzCT1hbatYheAp5vj1uhZpBz-koGRkGOIxcQ9CZM/edit?usp=sharing
+     * Draft outline/strawman for the report structure for discussion https://docs.google.com/document/d/13rotneLJmE1k6OKiSX6oofjlVzIG5qNIyl3MGEMlm7k/edit#/edit?usp=sharing  
 * Questions, Comments, Issues
 * Confirm Next Call
 
