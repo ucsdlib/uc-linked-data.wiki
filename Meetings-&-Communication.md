@@ -22,7 +22,6 @@
 - GitHub issues
 
 ## Call Information (using Zoom)
-- 
 - Join from PC, Mac, Linux, iOS or Android:  https://ucsd.zoom.us/j/238226258
 <details>
 ```
