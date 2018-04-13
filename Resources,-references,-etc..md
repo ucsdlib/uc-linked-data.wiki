@@ -9,3 +9,4 @@
 * [IMLS Shareable Authorities Forum Home](https://confluence.cornell.edu/display/sharedauth/IMLS+Shareable+Authorities+Forum+Home)
 * [Linked Data Infrastructure Models: Areas of Focus for PCC Strategies](https://www.loc.gov/aba/pcc/documents/LinkedDataInfrastructureModels.pdf)
 * [Western Name Authority File](https://sites.google.com/site/westernnameauthorityfile/)
+* [LD4L projects](https://wiki.duraspace.org/pages/viewpage.action?pageId=74515029)
