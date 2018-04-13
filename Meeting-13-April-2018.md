@@ -42,7 +42,17 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 * Discussion
     * Report https://docs.google.com/document/d/13rotneLJmE1k6OKiSX6oofjlVzIG5qNIyl3MGEMlm7k/edit#
     * Workplan - divide, draft, discuss
-        * https://github.com/ucsdlib/uc-linked-data/projects/3 or https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Final+Report%22 
+        * Divide work for report into sections https://github.com/ucsdlib/uc-linked-data/projects/3 or https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Final+Report%22 
+        * Everyone take a section 
+        * Draft versions by next Thursday 4/19 COB
+        * Meet Friday 4/20 to discuss the drafts, general issues, and obstacles.  The opportunities and recommendations sections will probably require the most time most discussion.
+        * Swap sections for the next week 4/20-4/27 of work for making discussed changes/additions and polishing, plus the sections not drafted during previous week.
+        * 4/25 COB sections ready for review
+        * 4/27 meeting - final group review, divy up final copy editing and document prep (bib, formatting, etc.)
+        * 4/30 finish up final document prep, submit to Beth.
+* Questions
+    * Schedule for a longer meeting 4/20?
+    * Schedule an extra meeting 4/26?  in case there are any remaining substantive issues that still need to be discussed.
 
 * If time, overview of the SHARE-VDE project at UCB
 
@@ -55,9 +65,6 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 * 
 *
 
-## Action Items from last time
-* 
-* 
 
 ## Action Items
 *
