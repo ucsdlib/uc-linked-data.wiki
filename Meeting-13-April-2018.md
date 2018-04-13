@@ -40,8 +40,14 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 ## Agenda
 * Updates
 * Discussion
+    * Report https://docs.google.com/document/d/13rotneLJmE1k6OKiSX6oofjlVzIG5qNIyl3MGEMlm7k/edit#
+    * Workplan
+    * https://github.com/ucsdlib/uc-linked-data/projects/3 or https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Final+Report%22 
+
+* If time, overview of the SHARE-VDE project at UCB
+
 * Questions, Comments, Issues
-* Confirm Next Call
+* Confirm Next Call - NEXT Friday April 20th, 2018
 
 ---
 
