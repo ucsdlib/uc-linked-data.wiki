@@ -38,34 +38,36 @@ Or Skype for Business (Lync):
 Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
-* Updates
 * Discussion
-    * Report https://docs.google.com/document/d/13rotneLJmE1k6OKiSX6oofjlVzIG5qNIyl3MGEMlm7k/edit#
-    * Workplan - divide, draft, discuss
-        * Divide work for report into sections https://github.com/ucsdlib/uc-linked-data/projects/3 or https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Final+Report%22 
-        * Everyone take a section 
-        * Draft versions by next Thursday 4/19 COB
-        * Meet Friday 4/20 to discuss the drafts, general issues, and obstacles.  The opportunities and recommendations sections will probably require the most time most discussion.
-        * Swap sections for the next week 4/20-4/25 COB for making discussed changes/additions and polishing, plus the sections not drafted during previous week.
-        * 4/25 COB sections ready for review
-        * 4/27 meeting - final group review, divy up final copy editing and document prep (bib, formatting, etc.)
-        * 4/30 finish up final document prep, submit to Beth.
-* Questions
-    * Schedule for a longer meeting 4/20?
-    * Schedule an extra meeting 4/26?  in case there are any remaining substantive issues that still need to be discussed.
+    * Workplan - divide, draft, discuss (details updated and moved to notes below)
 
-* If time, overview of the SHARE-VDE project at UCB
-
-* Questions, Comments, Issues
+* Question about meeting schedule
 * Confirm Next Call - NEXT Friday April 20th, 2018
 
 ---
-
 ## Notes
-* 
-*
+# Workplan & Schedule:
+* 4/13 - Everyone has chosen, or been assigned, a section of the report. 
+* 4/19 COB - Draft version of section ready for others to review.
+* 4/20 - Review full draft document, meeting (scheduled 1-2:30).  We'll discuss the drafts, and any questions that came up during our writing.  The opportunities and recommendations sections will probably require the most time for discussion. At this meeting we will also swap sections for the second round of writing.
+* 4/20-4/25 - Second round of writing.  Make changes discussed by group: additions, editing, polishing, etc.  Some sections probably won't need a second round of writing, so those will be swapped out for some of the sections not drafted during previous week.
+* 4/25 TBD - Possible meeting in case there are any significant content related issues that need to be discussed before our Friday meeting.
+* 4/25 COB - Almost done sections ready for review.
+* 4/26-4/27 - Group review and comment as needed in the google doc.
+* 4/27 meeting - Final group review and sign off on content.  Divy up final copy editing and document prep (bib, formatting, etc.)
+* 4/30 - Finish up final document prep, submit to Beth.
+
+Report writing [project](https://github.com/ucsdlib/uc-linked-data/projects/3) or [list of issues](https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Final+Report%22) 
+
+## Work process suggestions
+* Please work on your sections in the [google doc](https://docs.google.com/document/d/13rotneLJmE1k6OKiSX6oofjlVzIG5qNIyl3MGEMlm7k/edit#) as much as possible. 
+* For your section, focus on getting content down, even if you aren't 100% sure it's relevant, or structured correctly, etc. We'll trim content and structure after our discussion on 4/20.
+* If you need to talk through an issue or idea, get in touch with one or all of us.  There will usually be someone online or on the phone!
+* Since all of these sections are interrelated, you'll probably think of or find content relevant to other sections while working on your own.  Please contribute this either directly to the google doc draft or to the github issue for the relevant section.
+* Also add links to our [Resources, references,etc.](https://github.com/ucsdlib/uc-linked-data/wiki/Resources,-references,-etc.) page
+* Reading through the [Linked Data and UC Libraries strategic priorities summary](https://github.com/ucsdlib/uc-linked-data/wiki/Linked-data-and-UC-Libraries-strategic-priorities and the [Charge](https://github.com/ucsdlib/uc-linked-data/blob/master/files/Linked%20Data%20Charge%20-%20Final%202017.pdf) may be useful refreshers for scope, goals, language, etc.
 
 
 ## Action Items
-*
-*
+* Doodle poll & appointment for 4/25 meeting
+* ~Appointment for 4/20 meeting~
