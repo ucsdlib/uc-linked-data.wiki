@@ -43,5 +43,5 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Chrissy Rissmeyer, Kathryn Stine
      * Draft outline/strawman for the report structure for discussion https://docs.google.com/document/d/13rotneLJmE1k6OKiSX6oofjlVzIG5qNIyl3MGEMlm7k/edit#/edit?usp=sharing  
 
 ## Action Items
-* 
-*
+* ~clear out remaining github issues from previous stages~
+* ~create work plan for report writing~
