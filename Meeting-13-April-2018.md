@@ -46,7 +46,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
         * Everyone take a section 
         * Draft versions by next Thursday 4/19 COB
         * Meet Friday 4/20 to discuss the drafts, general issues, and obstacles.  The opportunities and recommendations sections will probably require the most time most discussion.
-        * Swap sections for the next week 4/20-4/27 of work for making discussed changes/additions and polishing, plus the sections not drafted during previous week.
+        * Swap sections for the next week 4/20-4/25 COB for making discussed changes/additions and polishing, plus the sections not drafted during previous week.
         * 4/25 COB sections ready for review
         * 4/27 meeting - final group review, divy up final copy editing and document prep (bib, formatting, etc.)
         * 4/30 finish up final document prep, submit to Beth.
