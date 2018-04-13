@@ -15,6 +15,9 @@
 - [Meeting 2018-02-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-February-2018)
 - [Meeting 2018-03-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-March-2018)
 - [Meeting 2018-03-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-March-2018)
+- [Meeting 2018-04-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-April-2018)
+- [Meeting 2018-04-20](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-20-April-2018)
+- [Meeting 2018-04-27](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-27-April-2018)
 
 # Communication
 - Regular Zoom meetings scheduled for 1pm the first and 3rd Friday of each month (call info below)
