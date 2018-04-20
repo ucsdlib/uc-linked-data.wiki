@@ -17,6 +17,7 @@
 - [Meeting 2018-03-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-March-2018)
 - [Meeting 2018-04-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-April-2018)
 - [Meeting 2018-04-20](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-20-April-2018)
+- [Meeting 2018-04-25](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-25-April-2018)
 - [Meeting 2018-04-27](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-27-April-2018)
 
 # Communication
