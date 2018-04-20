@@ -42,6 +42,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 * Discussion
     * Review full draft document
     * Next steps
+    * Wednesday meeting
 * Questions, Comments, Issues
 * Confirm Next Call
 
