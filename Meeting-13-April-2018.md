@@ -65,7 +65,7 @@ Report writing [project](https://github.com/ucsdlib/uc-linked-data/projects/3) o
 * If you need to talk through an issue or idea, get in touch with one or all of us.  There will usually be someone online or on the phone!
 * Since all of these sections are interrelated, you'll probably think of or find content relevant to other sections while working on your own.  Please contribute this either directly to the google doc draft or to the github issue for the relevant section.
 * Also add links to our [Resources, references,etc.](https://github.com/ucsdlib/uc-linked-data/wiki/Resources,-references,-etc.) page
-* Reading through the [Linked Data and UC Libraries strategic priorities summary](https://github.com/ucsdlib/uc-linked-data/wiki/Linked-data-and-UC-Libraries-strategic-priorities and the [Charge](https://github.com/ucsdlib/uc-linked-data/blob/master/files/Linked%20Data%20Charge%20-%20Final%202017.pdf) may be useful refreshers for scope, goals, language, etc.
+* Reading through the [Linked Data and UC Libraries strategic priorities summary](https://github.com/ucsdlib/uc-linked-data/wiki/Linked-data-and-UC-Libraries-strategic-priorities) and the [Charge](https://github.com/ucsdlib/uc-linked-data/blob/master/files/Linked%20Data%20Charge%20-%20Final%202017.pdf) may be useful refreshers for scope, goals, language, etc.
 
 
 ## Action Items
