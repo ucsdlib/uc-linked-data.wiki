@@ -49,13 +49,18 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Chrissy Rissmeyer, Kathryn Stine
 ---
 
 ## Notes
-* 
-*
+Reviewed report content - discussion added to document in text or comments
 
-## Action Items from last time
-* 
-* 
+Discussed next round of work 
+* Mon->Wednesday
+	* Chrissy -> background section
+	* Kevin -> use cases
+	* Kat ->  UC LD activity
+	* Noah -> Opportunities
+	* Rachel -> Appendix 1: Snapshots of UC Libraries
+	* Haiqing -> Appendix 5: Bibliography 
 
-## Action Items
-*
-*
+* Tues->Wednesday
+	* Arwen -> External projects narrative, COB Monday -> Recommendations
+	* Carl -> Recommendations, COB Monday -> External projects narrative
+
