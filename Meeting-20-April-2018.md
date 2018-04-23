@@ -35,7 +35,7 @@ Or Skype for Business (Lync):
 
 ---
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Kathryn Stine
+Kevin Balster, Noah Geraci, Arwen Hutt, Chrissy Rissmeyer, Kathryn Stine
 
 ## Agenda
 * Updates
@@ -44,7 +44,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
     * Next steps
     * Wednesday meeting
 * Questions, Comments, Issues
-* Confirm Next Call
+* Confirm Next Call - [Wednesday April 25th 9am](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-25-April-2018)
 
 ---
 
