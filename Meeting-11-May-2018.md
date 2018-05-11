@@ -38,13 +38,12 @@ Or Skype for Business (Lync):
 Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
-* Report submitted, yay!
-* Webinar planning - [draft proposal](https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#)
-* Meeting schedule
+#### Report submitted, yay!
+#### Webinar planning - [draft proposal](https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#)
+* Discussed a number of different ideas and approaches for the webinar series.  
+* ***Action Item:** Everyone - contribute to the brainstorming section of the webinar doc to help identify the projects, use-cases, themes, opportunities, and linked data essentials*
+* We will continue our discussion next Friday 5/18  
+#### Meeting schedule 
+* change to a weekly meeting schedule to work on the webinars
 
----
-
-## Notes
-* 
-*
 
