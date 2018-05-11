@@ -43,6 +43,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Haiqing Lin, Chrissy Rissmeyer, Kathryn 
 * Discussed a number of different ideas and approaches for the webinar series.  
 * ***Action Item:** Everyone - contribute to the brainstorming section of the webinar doc to help identify the projects, use-cases, themes, opportunities, and linked data essentials*
 * We will continue our discussion next Friday 5/18  
+* When we have a draft ready, we'll share with DOC and ask for their feedback & thoughts on timing vis-a-vis the report release
 #### Meeting schedule 
 * change to a weekly meeting schedule to work on the webinars
 
