@@ -1,4 +1,4 @@
-Friday 27 April 2018, 1:00:00 pm PST
+Friday 11 May 2018, 1:00:00 pm PST
 ---
 * Connection information: Meeting Link https://ucsd.zoom.us/j/809740621 or click `Details` below for more connection information
 
@@ -38,10 +38,9 @@ Or Skype for Business (Lync):
 Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Rissmeyer, Carl Stahmer, Kathryn Stine
 
 ## Agenda
-* Updates
-* Discussion
-* Questions, Comments, Issues
-* Confirm Next Call
+* Report submitted, yay!
+* Webinar planning
+* Meeting schedule
 
 ---
 
@@ -49,10 +48,3 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 * 
 *
 
-## Action Items from last time
-* 
-* 
-
-## Action Items
-*
-*
