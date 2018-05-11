@@ -39,7 +39,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Haiqing Lin, Chrissy Riss
 
 ## Agenda
 * Report submitted, yay!
-* Webinar planning
+* Webinar planning - [draft proposal](https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#)
 * Meeting schedule
 
 ---
