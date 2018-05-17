@@ -1,4 +1,4 @@
-Friday 11 May 2018, 1:00:00 pm PST
+Friday May 11, 2018 1:00:00 pm PST
 ---
 * Connection information: Meeting Link https://ucsd.zoom.us/j/809740621 or click `Details` below for more connection information
 
