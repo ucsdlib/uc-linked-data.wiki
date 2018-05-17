@@ -41,6 +41,8 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin
 ## Agenda
 #### Updates
 * DOC discussion of the report at their next meeting - Friday May 25th
+* Arwen OOO 5/25 - volunteer to lead the meeting?
+
 #### Webinar topics - [draft proposal](https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#)
 
 
