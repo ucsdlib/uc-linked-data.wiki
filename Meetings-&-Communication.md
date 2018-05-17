@@ -1,26 +1,29 @@
 # UC Linked Data Project Group Meetings
 
 ## Meeting Agenda / Notes
-- [Kick-off call - Monday, 25 September 2017, 1:00pm PST](https://github.com/ucsdlib/uc-linked-data/wiki/UC-Linked-Data-Project-Kick-off-meeting---September-25,-2017)
-- [Meeting 2017-10-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-October-2017)
-- ~Meeting 2017-10-27~ Meeting canceled 
-- [Meeting 2017-11-03](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-3-November-2017)
-- [Meeting 2017-11-17](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-17-November-2017)
-- [Meeting 2017-12-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-December-2017)
-- [Meeting 2017-12-15](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-15-December-2017)
-- [Meeting 2017-12-22](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-22-December-2017)
-- [Meeting 2018-01-12](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-12-January-2018)
-- [Meeting 2018-01-26](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-26-January-2018)
-- [Meeting 2018-02-09](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-9-February-2018)
-- [Meeting 2018-02-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-February-2018)
-- [Meeting 2018-03-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-March-2018)
-- [Meeting 2018-03-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-March-2018)
-- [Meeting 2018-04-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-April-2018)
-- [Meeting 2018-04-20](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-20-April-2018)
-- [Meeting 2018-04-25](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-25-April-2018)
-- [Meeting 2018-05-11](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-11-May-2018)
+- [Meeting 2018-06-15](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-15-June-2018)
+- [Meeting 2018-06-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-June-2018)
+- [Meeting 2018-06-01](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-1-June-2018)
+- [Meeting 2018-05-25](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-25-May-2018)
 - [Meeting 2018-05-18](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-18-May-2018)
-
+- [Meeting 2018-05-11](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-11-May-2018)
+- [Meeting 2018-04-25](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-25-April-2018)
+- [Meeting 2018-04-20](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-20-April-2018)
+- [Meeting 2018-04-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-April-2018)
+- [Meeting 2018-03-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-March-2018)
+- [Meeting 2018-03-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-March-2018)
+- [Meeting 2018-02-23](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-23-February-2018)
+- [Meeting 2018-02-09](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-9-February-2018)
+- [Meeting 2018-01-26](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-26-January-2018)
+- [Meeting 2018-01-12](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-12-January-2018)
+- [Meeting 2017-12-22](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-22-December-2017)
+- [Meeting 2017-12-15](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-15-December-2017)
+- [Meeting 2017-12-08](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-8-December-2017)
+- [Meeting 2017-11-17](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-17-November-2017)
+- [Meeting 2017-11-03](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-3-November-2017)
+- ~Meeting 2017-10-27~ Meeting canceled 
+- [Meeting 2017-10-13](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-13-October-2017)
+- [Kick-off call - Monday, 25 September 2017, 1:00pm PST](https://github.com/ucsdlib/uc-linked-data/wiki/UC-Linked-Data-Project-Kick-off-meeting---September-25,-2017)
 
 # Communication
 - Regular Zoom meetings scheduled for 1pm the first and 3rd Friday of each month (call info below)
