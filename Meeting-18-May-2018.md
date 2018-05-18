@@ -36,14 +36,21 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
+Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee
 
 ## Agenda
 #### Updates
 * DOC discussion of the report at their next meeting - Friday May 25th
-* Arwen OOO 5/25 - volunteer to lead the meeting?
+* Arwen probably OOO 5/25 - Noah volunteered to lead the meeting
 
 #### Webinar topics - [draft proposal](https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#)
+* The group decided to start working on slide content for the broad categories of content identified, and then using that draft content revisit the ordering and structure questions.  We'll start with a similar approach to the report writing, with multiple eyes/rounds on the sections.  We'll look at initial draft content/ideas at our next meeting.
+* We discussed and clarified the broad categories some, and discussed possible, general, audience groups for them and those on the call got initial sections to work on.  
+* We want to have a template for creating a consistent visual style for the slides and presentations - inspirations are the Salmon Report and Sherri Berger's presentation style, which will give us a good frame for including images from the UC Collections. We'll get a first pass template up on google slides and then all work in the same presentation for the moment.
 
-
+* Action items
+    * Arwen will create issues for the tickets
+    * Arwen will make a first pass at a google slides template with some style customization (aiming for Monday 5/21)
+    * Kevin, Noah, Rachel, and Arwen - start some draft slides for assigned categories for next weeks meetings
+  
 
