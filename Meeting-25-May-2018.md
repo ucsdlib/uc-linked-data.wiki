@@ -47,6 +47,8 @@ Kevin Balster, Noah Geraci, Carl Stahmer, Kathryn Stine
 * [Tickets](https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Webinar+Series%22) based on five content areas:
      * projects
      * opportunities for systemwide work
-     * linked data essentials (started work on slides [here](https://docs.google.com/presentation/d/1Dvl51RMp1W-yUA_LV0NYXoX2ndRsQeKLRB6Q3kjNL5s/edit#slide=id.g3adbf8df9a_0_49))
+     * linked data essentials
      * use cases
      * report highlights/themes/etc.
+* Audiences, competencies, goals: who are audiences for webinars? how do we make it a good use of people's time? What do we want them to be able to do after attending a webinar? (but also keeping big picture in mind, of library leadership as ultimate audience)
+* Timeframe/deadlines for webinars: currently unclear, Arwen should have more info after participating on DOC call.
