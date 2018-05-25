@@ -36,7 +36,7 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
+Kevin Balster, Noah Geraci, Carl Stahmer, Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
 
 
 ## Agenda
@@ -49,6 +49,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin
      * linked data essentials
      * use cases
      * report highlights/themes/etc.
+* Noah started work on "essentials" slides [here](https://docs.google.com/presentation/d/1Dvl51RMp1W-yUA_LV0NYXoX2ndRsQeKLRB6Q3kjNL5s/edit#slide=id.g3adbf8df9a_0_49)
 
 
 
