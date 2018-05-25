@@ -51,5 +51,8 @@ Kevin Balster, Noah Geraci, Carl Stahmer, Kathryn Stine
      * use cases
      * report highlights/themes/etc.
 * Aiming for 2-3 webinars (not 1:1 match with content areas)
-* Audiences, competencies, goals: who are audiences for webinars? how do we make it a good use of people's time? What do we want them to be able to do after attending a webinar? (but also keeping big picture in mind, of library leadership as ultimate audience)
+* Some discussion of audiences, competencies, goals: how do we make it a good use of people's time? What do we want them to be able to do after attending a webinar? (but also keeping big picture in mind, of library leadership as ultimate audience)
 * Timeframe/deadlines for webinars: currently unclear, Arwen should have more info after participating on DOC call.
+
+## Action items
+Noah, Kevin continue working on draft slides. Kathryn, Carl now assigned to content areas and also work on draft slides.
