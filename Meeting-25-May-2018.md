@@ -55,4 +55,4 @@ Kevin Balster, Noah Geraci, Carl Stahmer, Kathryn Stine
 * Timeframe/deadlines for webinars: currently unclear, Arwen should have more info after participating on DOC call.
 
 ## Action items
-Noah, Kevin continue working on draft slides. Kathryn, Carl now assigned to content areas and also work on draft slides.
+Noah, Kevin continue working on draft slides. Kathryn, Carl now assigned to content areas and will start work on draft slides.
