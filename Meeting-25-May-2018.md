@@ -47,6 +47,6 @@ Kevin Balster, Noah Geraci, Carl Stahmer, Haiqing Lin, Kathryn Stine, Chrissy Ri
 * [Tickets](https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Webinar+Series%22) based on five content areas:
      * projects
      * opportunities for systemwide work
-     * linked data essentials (started work on slides [here](https://docs.google.com/presentation/d/1Dvl51RMp1W-yUA_LV0NYXoX2ndRsQeKLRB6Q3kjNL5s/edit#slide=id.g3adbf8df9a_0_49)
+     * linked data essentials (started work on slides [here](https://docs.google.com/presentation/d/1Dvl51RMp1W-yUA_LV0NYXoX2ndRsQeKLRB6Q3kjNL5s/edit#slide=id.g3adbf8df9a_0_49))
      * use cases
      * report highlights/themes/etc.
