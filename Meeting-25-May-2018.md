@@ -40,5 +40,15 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin
 
 
 ## Agenda
-#### 
+### Webinars
+* [Webinar notes](https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit?usp=sharing)
+* Arwen has created a [template](https://docs.google.com/presentation/d/1c7qo0Q-ii-yk_urm9CCOKLTUQR4VNIKzXBju3kH00kQ/edit#slide=id.g3add4720cc_0_0) in Google Slides
+* [Tickets](https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22Webinar+Series%22) based on five content areas:
+     * projects
+     * opportunities for systemwide work
+     * linked data essentials
+     * use cases
+     * report highlights/themes/etc.
+
+
 
