@@ -36,8 +36,11 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Carl Stahmer, Rachel Jaffee, Haiqing Lin, Kathryn Stine, Chrissy Rissmeyer
+Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer
 
 ## Agenda
 #### 
-
+* Canceling the June 22nd meeting (ALA and other conflicts)
+* Arwen will set up new slack channel for general linked data discussion in UC Tech, add group members and respondents to survey, and email survey respondents (so those who are not already in the UC Tech Slack are aware), and archive the groups channel.
+* Group will continue working on webinars for the next two weeks
+* At June 29th meeting will discuss possible timeline for webinars
