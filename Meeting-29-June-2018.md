@@ -36,9 +36,28 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer, Kathryn Stine, Haiqing Lin, Carl Stahmer
+Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer, Kathryn Stine, Haiqing Lin
 
 ## Agenda
 #### 
-* New slack channel for general linked data discussion in UC Tech (I still need to email survey respondents and archive the groups channel)
-* At June 29th meeting will discuss possible timeline for webinars
+* Webinar content areas coalescing into three groups
+1. Linked data essentials and use cases #40
+2. Current activity, UC and beyond #39
+3. Systemwide opportunities #38
+* Decided that spacing the webinars with roughly two weeks between could provide continuity 
+* Decided on some initial target dates to work towards:
+    * July 27th - first drafts completed for webinars 1&2
+    * mid-August (or 2-3 weeks before Webinar 1) - announcements
+    * Week of September 3rd - Webinar 1
+    * Week of September 17th - Webinar 2
+    * Week of October 1st - Webinar 3
+* Workplan will follow the same rough outline of the report:
+    * Use the github ticket assignments to indicate who is focusing on a particular webinar
+    * Multiple people can be on each ticket/webinar
+    * Everyone can contribute anywhere
+    * Meet weekly to discuss progress of drafts
+
+#### Action Items
+* Follow up with Beth about DOC feedback on report, webinar outline, and SILS planning
+* Email survey respondents about new slack channel and archive the groups channel
+* ~Create new github tickets for 3 webinars~
