@@ -41,9 +41,9 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer, Kathry
 ## Agenda
 #### 
 * Webinar content areas coalescing into three groups
-1. Linked data essentials and use cases #40
-2. Current activity, UC and beyond #39
-3. Systemwide opportunities #38
+    * Linked data essentials and use cases #40
+    * Current activity, UC and beyond #39
+    * Systemwide opportunities #38
 * Decided that spacing the webinars with roughly two weeks between could provide continuity 
 * Decided on some initial target dates to work towards:
     * July 27th - first drafts completed for webinars 1&2
@@ -51,7 +51,7 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer, Kathry
     * Week of September 3rd - Webinar 1
     * Week of September 17th - Webinar 2
     * Week of October 1st - Webinar 3
-* Workplan will follow the same rough outline of the report:
+* Workplan will similar to the approach used for writing the report:
     * Use the github ticket assignments to indicate who is focusing on a particular webinar
     * Multiple people can be on each ticket/webinar
     * Everyone can contribute anywhere
