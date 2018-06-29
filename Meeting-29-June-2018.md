@@ -60,4 +60,5 @@ Kevin Balster, Noah Geraci, Arwen Hutt, Rachel Jaffee, Chrissy Rissmeyer, Kathry
 #### Action Items
 * Follow up with Beth about DOC feedback on report, webinar outline, and SILS planning
 * Email survey respondents about new slack channel and archive the groups channel
+* Extend meeting series
 * ~Create new github tickets for 3 webinars~
