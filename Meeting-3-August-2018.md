@@ -38,9 +38,14 @@ Or Skype for Business (Lync):
 ## Attendees
 Kevin Balster, Noah Geraci, Rachel Jaffee, Chrissy Rissmeyer, Kathryn Stine, Arwen Hutt, Carl Stahmer, Haiqing Lin
 
-## Agenda
-#### 
-* DOC feedback 
+## Notes
+### Webinars
+* Discussed the focusing webinar 2 on authority related projects, to facilitate selection, build an area of user understanding, and reflect the groups recommendation of this as an important area of work.  We'll all review the projects list to get a better idea of whether there are sufficient projects to do this.
+* We discussed having invited speakers to talk about their projects in Webinar 2.  Everyone likes the idea if the logistics work.  Revisit after we are clearer on the authority focus.
+* If we include some of the data from the survey/bof we might want to "re-run" the numbers based on the more complete project list in the appendix (this probably wouldn't apply to the opinion based questions on the survey, but may be useful for the technology/standard/etc. metrics)
 
-#### Action Items
-* 
+### Action items:
+* (everyone) Review project list in report to see if we think there is enough content to focus Webinar #2 on authority work
+* (everyone) Add new projects to project appendix
+* (everyone) Work on revisions to the report to make the individual recommendations more autonomous 
+	
