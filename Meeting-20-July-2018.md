@@ -1,4 +1,4 @@
-Friday June 15, 2018 1:00:00 pm PST
+Friday July 20, 2018 1:00:00 pm PST
 ---
 * Connection information: Meeting Link https://ucsd.zoom.us/j/809740621 or click `Details` below for more connection information
 
