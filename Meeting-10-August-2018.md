@@ -42,11 +42,12 @@ Kevin Balster, Noah Geraci, Rachel Jaffee, Chrissy Rissmeyer, Arwen Hutt, Carl S
 ### Check in on webinars & report
 * Discussed scope and audience for webinars some more, especially as it relates to webinar 2 and the proposed focus on authority work (more notes reflected in the webinar outline google doc)
 
-
-### Action items from last week:
+### Action items:
 * (Arwen) work on triples/network content for webinar 1
 * (Kevin) take another pass at integrating discussion into a revised outline for webinar 2
 * (Chrissy) work on slides for use case 2 (webinar 1)
+
+### Action items from last week:
 * (everyone) Review project list in report to see if we think there is enough content to focus Webinar #2 on authority work
 * (everyone) Add new projects to project appendix
 * (everyone) Work on revisions to the report to make the individual recommendations more autonomous 
