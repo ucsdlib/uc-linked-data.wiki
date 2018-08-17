@@ -1,4 +1,4 @@
-Friday June 15, 2018 1:00:00 pm PST
+Friday August 10, 2018 1:00:00 pm PST
 ---
 * Connection information: Meeting Link https://ucsd.zoom.us/j/809740621 or click `Details` below for more connection information
 
@@ -39,9 +39,14 @@ Or Skype for Business (Lync):
 Kevin Balster, Noah Geraci, Rachel Jaffee, Chrissy Rissmeyer, Arwen Hutt, Carl Stahmer, Haiqing Lin
 
 ## Agenda
-### Check in on webinars and report work
+### Check in on webinars & report
+* Discussed scope and audience for webinars some more, especially as it relates to webinar 2 and the proposed focus on authority work (more notes reflected in the webinar outline google doc)
+
 
 ### Action items from last week:
+* (Arwen) work on triples/network content for webinar 1
+* (Kevin) take another pass at integrating discussion into a revised outline for webinar 2
+* (Chrissy) work on slides for use case 2 (webinar 1)
 * (everyone) Review project list in report to see if we think there is enough content to focus Webinar #2 on authority work
 * (everyone) Add new projects to project appendix
 * (everyone) Work on revisions to the report to make the individual recommendations more autonomous 
