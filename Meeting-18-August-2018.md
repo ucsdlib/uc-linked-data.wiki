@@ -36,7 +36,7 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin Balster, Noah Geraci, Rachel Jaffee, Chrissy Rissmeyer, Arwen Hutt, Carl Stahmer, Haiqing Lin, Kathryn Stine
+Kevin Balster, Noah Geraci, Rachel Jaffee, Chrissy Rissmeyer, Arwen Hutt
 
 ## Agenda
 ### Check in on webinars and report feedback from DOC
