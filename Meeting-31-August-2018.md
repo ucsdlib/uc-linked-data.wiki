@@ -39,4 +39,5 @@ Or Skype for Business (Lync):
 Kevin Balster, Noah Geraci, Carl Stahmer, Haiqing Lin, Arwen Hutt
 
 ## Agenda
-### Check-in and discussed need to reevaluate timeline.  Arwen will send out a poll or something to gauge everyone's capacity over the next month or so to help us estimate when we can schedule the webinars.
+### Check-in
+Discussed need to reevaluate timeline.  Arwen will send out a poll or something to gauge everyone's capacity over the next month or so to help us estimate when we can schedule the webinars.
