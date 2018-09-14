@@ -39,10 +39,12 @@ Or Skype for Business (Lync):
 
 
 ## Agenda
-### Report https://docs.google.com/document/d/1_eSrORAgvz2lbrAs7_WRIyEmVU0Qh6tSPIi2ODysydU/edit?usp=sharing 
+### Report 
+* version 2 https://docs.google.com/document/d/1_eSrORAgvz2lbrAs7_WRIyEmVU0Qh6tSPIi2ODysydU/edit?usp=sharing 
 ### Webinar 2 
 * outline: https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#heading=h.kkcw10u5o298
 * Draft slide deck: https://docs.google.com/presentation/d/1lUBnVKOLcutdXU5pBsDGX8ur1ZbXwTjnP3mquns7aY8/edit#slide=id.g3add4720cc_0_0
-### Webinar logistics https://docs.google.com/document/d/1M5p3y7ARnE9acFasrqitDNfGN4SVw3FE8k92XmuIBto/edit?usp=sharing
+### Webinar logistics 
+* https://docs.google.com/document/d/1M5p3y7ARnE9acFasrqitDNfGN4SVw3FE8k92XmuIBto/edit?usp=sharing
 
 
