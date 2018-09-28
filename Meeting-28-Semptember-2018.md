@@ -53,7 +53,7 @@ Or Skype for Business (Lync):
 ### Webinar 2 
 * outline: https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#heading=h.kkcw10u5o298
 * new draft slide deck: https://docs.google.com/presentation/d/12aVzbUmec2cssb-T4h9aKnni0XSzJpxU-6sTfDAfM3A/edit#slide=id.g4275e27875_0_760 
-    * structure?  
+    * group review on overall structure
     * select projects to highlight
 
 ### Tasks, etc.
