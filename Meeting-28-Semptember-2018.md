@@ -42,8 +42,9 @@ Or Skype for Business (Lync):
 ### Report 
 * version 2 https://docs.google.com/document/d/1_eSrORAgvz2lbrAs7_WRIyEmVU0Qh6tSPIi2ODysydU/edit?usp=sharing 
     * quick revisit of group name
-    * draft charge for authorities group?
-    * accompanying email to DOC
+    * accompanying email to DOC https://docs.google.com/document/d/1yKlhMnJ6PWkN8se4-sTJKfWxzvL6k4pFP78s4jsiP9I/edit
+        * thoughts on recommendation 2 specifics?
+        * thoughts on approaches to implementing recommendation 3?
 
 ### Speakers 
 * discuss speakers for the webinars
