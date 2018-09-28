@@ -49,7 +49,7 @@ Or Skype for Business (Lync):
 ### Speakers 
 * discuss speakers for the webinars
 * dates
-    * weeks of Oct 15 & 29th, maybe Wednesdays 17th & 31st?
+    * weeks of Nov. 8th & 14/15th - noon
 
 ### Webinar 2 
 * outline: https://docs.google.com/document/d/17X98lkCN6DZTH03e-NNc-k35BnUwjXcpZHcBIB0eyYo/edit#heading=h.kkcw10u5o298
