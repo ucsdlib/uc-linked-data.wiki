@@ -44,7 +44,7 @@ Or Skype for Business (Lync):
 
 ### Webinars 
 * verify dates
-    * weeks of Nov. 8th & 14/15th - noon
+    * Nov. 8th & 29th - noon both times
 * tickets and project board https://github.com/ucsdlib/uc-linked-data/projects/4
 
 
