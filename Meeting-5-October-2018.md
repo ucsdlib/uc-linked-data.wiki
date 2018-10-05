@@ -36,7 +36,7 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-
+Kevin, Chrissy, Kathryn, Noah, Haiqing, Arwen
 
 ## Agenda
 ### Report 
