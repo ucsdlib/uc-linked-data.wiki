@@ -43,11 +43,11 @@ Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/8
 
 ### Logistics
 * Decisions on zoom settings
-* Announcements https://github.com/ucsdlib/uc-linked-data/issues/65
+* Announcements [#65](../issues/65) 
 * Review https://docs.google.com/document/d/1M5p3y7ARnE9acFasrqitDNfGN4SVw3FE8k92XmuIBto/edit
 
 ### Webinar content
-*Discuss draft profiles https://github.com/ucsdlib/uc-linked-data/issues/64
+*Discuss draft profiles [#64](../issues/64)
 
 
 
