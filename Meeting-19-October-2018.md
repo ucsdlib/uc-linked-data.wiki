@@ -42,7 +42,7 @@ Kevin, Carl, Kathryn, Noah, Arwen, Haiqing
 Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/3
 
 ### Logistics
-* Decide on titles #54 [#54](../issues/54)
+* Decide on titles [#54](../issues/54)
 * Final reveiw
     * webinar announcement text [#52](../issues/52)
     * housekeeping and logistics slide [#53](../issues/53)
