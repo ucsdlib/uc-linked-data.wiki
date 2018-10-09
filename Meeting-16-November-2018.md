@@ -39,7 +39,7 @@ Or Skype for Business (Lync):
 Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy
 
 ## Agenda
-Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/6
+Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/7
 
 ### Logistics
 * ?
