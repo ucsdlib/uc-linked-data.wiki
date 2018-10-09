@@ -2,7 +2,7 @@
 
 ## Meeting Agenda / Notes
 - [Meeting 2018-11-30](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-30-November-2018)
-- [Meeting 2018-11-23] - no meeting, day after Thanksgiving!
+- Meeting 2018-11-23 - no meeting, day after Thanksgiving!
 - [Meeting 2018-11-16](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-16-November-2018)
 - [Meeting 2018-11-09](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-19-November-2018)
 - [Meeting 2018-11-02](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-2-November-2018)
