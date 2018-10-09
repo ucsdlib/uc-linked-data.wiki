@@ -42,17 +42,17 @@ Kevin, Carl, Kathryn, Noah, Arwen, Haiqing
 Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/3
 
 ### Logistics
-* Decide on titles #54
+* Decide on titles #54 [#54](../issues/54)
 * Final reveiw
-    * webinar announcement text #52
-    * housekeeping and logistics slide #53
-* Announcements https://github.com/ucsdlib/uc-linked-data/issues/65
+    * webinar announcement text [#52](../issues/52)
+    * housekeeping and logistics slide [#53](../issues/53)
+* Announcements [#65](../issues/65)
 * Review https://docs.google.com/document/d/1M5p3y7ARnE9acFasrqitDNfGN4SVw3FE8k92XmuIBto/edit
 
 ### Webinar content
 * Webinar 1:
     * #61, #60, #59
-    * Additional examples needed? #63
+    * Additional examples needed? [#63](../issues/63)
 
 * Webinar 2
     * review project profiles, discuss work still needed
