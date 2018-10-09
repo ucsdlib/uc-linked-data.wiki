@@ -50,7 +50,7 @@ Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/3
 * Review https://docs.google.com/document/d/1M5p3y7ARnE9acFasrqitDNfGN4SVw3FE8k92XmuIBto/edit
 
 ### Webinar content
-* Review content for Webinar 1:
+* Webinar 1:
     * #61, #60, #59
     * Additional examples needed? #63
 
