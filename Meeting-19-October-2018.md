@@ -51,7 +51,7 @@ Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/3
 
 ### Webinar content
 * Webinar 1:
-    * #61, #60, #59
+    * [#61](../issues/61), [#60](../issues/60), [#59](../issues/59)
     * Additional examples needed? [#63](../issues/63)
 
 * Webinar 2
