@@ -7,7 +7,7 @@
 - [Meeting 2018-11-09](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-9-November-2018)
 - [Meeting 2018-11-02](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-2-November-2018)
 - [Meeting 2018-10-26](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-26-October-2018)
-- [Meeting 2018-10-19](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-19-October-2018)
+- Meeting 2018-10-19 - canceled!
 - [Meeting 2018-10-12](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-12-October-2018)
 - [Meeting 2018-10-05](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-5-October-2018)
 - [Meeting 2018-09-28](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-28-Semptember-2018)
