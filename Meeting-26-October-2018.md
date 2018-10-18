@@ -42,13 +42,50 @@ Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy, Rachel
 Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/4
 
 ### Logistics
-* 
+* Adjusted dates for [#69 webinar 1](../issues/69) and [#70 webinar 2](../issues/70)
+    * Conferences that may impact dates
+        * ALA midwinter January 25-29
+        * Code4Lib February 19-22
+    * Related issues
+        * [#57 Milestones for content completion](../issues/57)
+        * [#41 Zoom license](../issues/41)
+  
+* Meeting schedule
+    * Series extended
+    * Rescheduling 11/2 meeting
+* Review webinar announcement text draft [#52](../issues/52) and set completion date
+* Discuss and decide on [#64 Zoom configuration](../issues/64)
+    *  https://docs.google.com/document/d/1M5p3y7ARnE9acFasrqitDNfGN4SVw3FE8k92XmuIBto/edit
 
-### Webinars scheduling
-* Adjusted dates for webinar 1 and webinar 2, possibly before ALA? 
-    * ALA midwinter January 25-29
-    * Code4Lib February 19-22
+* Discuss & assign work still needed
+    * [#54 Title ideas](../issues/54)
+    * [#65 Webinar announcement email list](../issues/65)
+    * [#66 Webinar email and zoom notification schedule](../issues/66)
+    * [#53 Housekeeping and logistics slides](../issues/53)
+
  
+### Content
+* Webinar 1
+    * Review work done
+        * [#59 triples](../issues/59)
+    * Discuss work still needed
+        * [#61 reconciliation](../issues/61)
+        * [#63 additional examples](../issues/63)
+        * [#60 network/graph](../issues/60)
+        * [#62 ordering of sections](../issues/62)
+
+* Webinar 2
+    * Review work done:
+        * [#44 Riverside wikidata authorities](../issues/44)
+        * [#45 UCLA CONSER work](../issues/45)
+    * Discuss work still needed:
+        * [#43 UCSD local authorities](../issues/43)
+        * [#49 UCSC backstage uri->marc](../issues/49)
+        * [#47 Davis catalog/wikibase project](../issues/47)
+        * [#50 Share-vde/LD4P2](../issues/50)
+        * [#46 UCSB/UCSD collaborative modeling](../issues/46)
+        * [#42 UCSB storing URIs, auto updates](../issues/42)
+
 
 
 
