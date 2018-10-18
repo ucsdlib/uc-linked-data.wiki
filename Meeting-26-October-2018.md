@@ -36,7 +36,7 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy
+Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy, Rachel
 
 ## Agenda
 Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/4
@@ -44,13 +44,10 @@ Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/4
 ### Logistics
 * 
 
-### Webinar content
-* Webinar 1:
-    * Ordering of sections and examples #62
-    * What else needs to be done?  (speaker notes, finishing, etc.)
-
-* Webinar 2
-    * New tickets created for W2 work? [tbd]
+### Webinars scheduling
+* Adjusted dates for webinar 1 and webinar 2, possibly before ALA? 
+    * ALA midwinter January 25-29
+    * Code4Lib February 19-22
  
 
 
