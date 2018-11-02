@@ -1,4 +1,4 @@
-Friday November 2, 2018 1:00:00 pm PST
+Friday November 2, 2018 **3:00:00 pm PST**
 ---
 * Connection information: Meeting Link https://ucsd.zoom.us/j/809740621 or click `Details` below for more connection information
 
@@ -36,27 +36,20 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy
+Kevin, Kathryn, Noah, Arwen, Chrissy, Rachel
 
 ## Agenda
-Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/5
+Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/4
 
 ### Logistics
-* ?
-
-### Webinar content
-* Webinar 1:
-    * Final review
-
-* Webinar 2
-    * [tbd]
+* Finalize dates [#69 webinar 1](../issues/69) January 9th or 10th and [#70 webinar 2](../issues/70) January 16th (or 17th)
+* Date for practice session 8th?
+    * Related issues
+        * [#57 Milestones for content completion](../issues/57)
+  
+* Review webinar announcement text draft [#52](../issues/52) 
+* Discuss [#54 Title ideas](../issues/54)
+* Other items:
+    * [#65 Webinar announcement email list](../issues/65)
+    * [#66 Webinar email and zoom notification schedule](../issues/66)
  
-
-
-
-
-
-
-
-
-
