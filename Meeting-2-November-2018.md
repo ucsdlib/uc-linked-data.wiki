@@ -46,6 +46,8 @@ Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/4
 * Date for practice session 8th?
     * Related issues
         * [#57 Milestones for content completion](../issues/57)
+* Full group review for both webinars December 14th (extended meeting?)
+* Content handed off to Carl and Kathryn by December 21st?
   
 * Review webinar announcement text draft [#52](../issues/52) 
 * Discuss [#54 Title ideas](../issues/54)
