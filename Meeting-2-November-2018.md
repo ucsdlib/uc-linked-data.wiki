@@ -42,16 +42,20 @@ Kevin, Kathryn, Noah, Arwen, Chrissy, Rachel
 Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/4
 
 ### Logistics
-* Finalize dates [#69 webinar 1](../issues/69) January 9th or 10th and [#70 webinar 2](../issues/70) January 16th (or 17th)
-* Date for practice session 8th?
-    * Related issues
-        * [#57 Milestones for content completion](../issues/57)
-* Full group review for both webinars December 14th (extended meeting?)
-* Content handed off to Carl and Kathryn by December 21st?
-  
-* Review webinar announcement text draft [#52](../issues/52) 
-* Discuss [#54 Title ideas](../issues/54)
-* Other items:
-    * [#65 Webinar announcement email list](../issues/65)
-    * [#66 Webinar email and zoom notification schedule](../issues/66)
+#### Finalize dates for webinars and related work:
+* 12/14 Meeting - Final group review (extended meeting)
+* 12/21 Final slide decks to Kathryn and Carl
+* 1/9/2019 - Reminder for Webinar 1 (zoom)
+* 1/10/2019 - Webinar 1 presentation
+* ~1/14/2019 (4-5 days after) - Follow up email with link to recording (zoom)
+* 1/15/2019 - Reminder for Webinar 2 -- email and/or zoom?
+* 1/16/2019 - Webinar 2 presentation
+* ~1/21/2019 - (4-5 days after) - Follow up email with link to recording (zoom)
+
+### to do still  
+* Review webinar announcement text draft [#52](../issues/52) - Arwen will check in on this, and reassign if needed
+* [#54 Title ideas](../issues/54) - Arwen will draft something for the group to improve or approve
+* Finish [#65 Webinar announcement email list](../issues/65)
+* Arwen - check with DOC about distribution of the final report
+* Chrissy - will send out an invitation for the practice session
  
