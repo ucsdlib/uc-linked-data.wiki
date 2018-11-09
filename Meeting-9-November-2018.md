@@ -36,27 +36,17 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy
+Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy, Rachel
 
 ## Agenda
 Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/6
 
-### Logistics
-* ?
+* Review webinar announcement (issue #52) text draft https://docs.google.com/document/d/1ELAZ3w5xen4NtyeTraC-ikXx5KoO8Vb4KlgmItsWuBo/edit 
+* #54 Title ideas - Arwen will draft something for the group to improve or approve
+* Finish #65 Webinar announcement email list
+* Distribution of the final report
+* Chrissy - will send out an invitation for the practice session
 
-### Webinar content
-* Webinar 1:
-    * Debrief
-
-* Webinar 2
-    * [tbd]
- 
-
-
-
-
-
-
-
+### Content check in
 
 
