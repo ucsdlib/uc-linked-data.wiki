@@ -36,11 +36,30 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy
+Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy, Rachel
 
 ## Agenda
-### Wrap up 
-* anything left to do?
+### Announcement
+* Ready to send?! https://docs.google.com/document/d/1ELAZ3w5xen4NtyeTraC-ikXx5KoO8Vb4KlgmItsWuBo/edit 
+     * Titles
+     * Bios
+     * Zoom
+* Group email distribution: https://docs.google.com/document/d/1knJ2-KoMoO8oui1DF6hHOuMgfMlNVXNLJSvESjFzVT8/edit
+
+
+### Group review of webinars to identify what's left to do and who's going to do what
+* Webinar 1 https://drive.google.com/open?id=1Dvl51RMp1W-yUA_LV0NYXoX2ndRsQeKLRB6Q3kjNL5s 
+* Webinar 2 https://drive.google.com/open?id=12aVzbUmec2cssb-T4h9aKnni0XSzJpxU-6sTfDAfM3A
+* Working meetings in the next two weeks?
+
+
+
+### Timeline
+* Final group content review December 14th
+* Content finalized December 21st
+
+
+
 
 
 
