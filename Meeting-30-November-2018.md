@@ -46,10 +46,13 @@ Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy, Rachel
      * Zoom
 * Group email distribution: https://docs.google.com/document/d/1knJ2-KoMoO8oui1DF6hHOuMgfMlNVXNLJSvESjFzVT8/edit
 
-
 ### Group review of webinars to identify what's left to do and who's going to do what
 * Webinar 1 https://drive.google.com/open?id=1Dvl51RMp1W-yUA_LV0NYXoX2ndRsQeKLRB6Q3kjNL5s 
+     * more examples especially from live linked data usages (building on the "linked data you didn't know you were using")
+     * 
 * Webinar 2 https://drive.google.com/open?id=12aVzbUmec2cssb-T4h9aKnni0XSzJpxU-6sTfDAfM3A
+     * work on/set profile template
+     * profile content (almost everyone)
 * Working meetings in the next two weeks?
 
 
