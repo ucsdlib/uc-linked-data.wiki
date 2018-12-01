@@ -49,7 +49,7 @@ Kevin, Carl, Kathryn, Noah, Arwen, Chrissy
 * For the final section of W2 (opportunities) we want to communicate our enthusiasm, and hopefully get others excited, without being prescriptive. So this could be a combination of ideas from the use cases and opportunities sections of the report, and tied to or inspired by the current work being done.  
 * Wanting to indicate where those interested in linked data conversations and work could continue the conversation.  Arwen will check in with DOC about report.
 
-
+## Work for our next meeting December 7th -> https://github.com/ucsdlib/uc-linked-data/milestone/9 
 
 
 ### Timeline
