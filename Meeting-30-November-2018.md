@@ -36,24 +36,19 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Carl, Kathryn, Noah, Arwen, Haiqing, Chrissy, Rachel
+Kevin, Carl, Kathryn, Noah, Arwen, Chrissy
 
-## Agenda
-### Announcement
-* Ready to send?! https://docs.google.com/document/d/1ELAZ3w5xen4NtyeTraC-ikXx5KoO8Vb4KlgmItsWuBo/edit 
-     * Titles
-     * Bios
-     * Zoom
-* Group email distribution: https://docs.google.com/document/d/1knJ2-KoMoO8oui1DF6hHOuMgfMlNVXNLJSvESjFzVT8/edit
+### Notes
+* Announcement ready to send - assignments etc. at: https://github.com/ucsdlib/uc-linked-data/issues/65
+* Reviewed both webinars and identified work to do - notes added to existing tickets or new tickets created
+* No extra working meetings this week
+* Possible outside reviewers for SHARE VDE/LD4P, CDL ID services profiles (added to related issues)
+* Formatting for profile slides https://github.com/ucsdlib/uc-linked-data/issues/71
+	* Slides more visual than information/text dense
+	* Speaker notes should contain the bulk of the information, Kathryn will look at creating an outline of points that may be useful to include in the speaker notes, and add these to the slides
+* For the final section of W2 (opportunities) we want to communicate our enthusiasm, and hopefully get others excited, without being prescriptive. So this could be a combination of ideas from the use cases and opportunities sections of the report, and tied to or inspired by the current work being done.  
+* Wanting to indicate where those interested in linked data conversations and work could continue the conversation.  Arwen will check in with DOC about report.
 
-### Group review of webinars to identify what's left to do and who's going to do what
-* Webinar 1 https://drive.google.com/open?id=1Dvl51RMp1W-yUA_LV0NYXoX2ndRsQeKLRB6Q3kjNL5s 
-     * more examples especially from live linked data usages (building on the "linked data you didn't know you were using")
-     * 
-* Webinar 2 https://drive.google.com/open?id=12aVzbUmec2cssb-T4h9aKnni0XSzJpxU-6sTfDAfM3A
-     * work on/set profile template
-     * profile content (almost everyone)
-* Working meetings in the next two weeks?
 
 
 
