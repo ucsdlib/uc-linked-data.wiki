@@ -36,7 +36,7 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Carl, Kathryn, Noah, Arwen, Chrissy, Haiqing, Rachel
+Kevin, Carl, Kathryn, Noah, Arwen, Chrissy, Haiqing
 
 ### Notes
 * Announcement distribution https://github.com/ucsdlib/uc-linked-data/issues/65
