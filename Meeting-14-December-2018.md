@@ -38,8 +38,10 @@ Or Skype for Business (Lync):
 ## Attendees
 Kevin, Carl, Kathryn, Noah, Arwen, Chrissy, Haiqing, Rachel
 
-### Notes
+### Agenda
 * Finalize roles for webinars https://github.com/ucsdlib/uc-linked-data/issues/73 
+* Review webinar 2
+* Review webinar 1
 
 ## Work for December 14th ->  
 
