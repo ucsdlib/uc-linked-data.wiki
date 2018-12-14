@@ -43,8 +43,6 @@ Kevin, Carl, Kathryn, Noah, Arwen, Chrissy, Haiqing, Rachel
 * Review webinar 2
 * Review webinar 1
 
-## Work for December 14th ->  
-
 
 ### Timeline
 * Content finalized December 21st
