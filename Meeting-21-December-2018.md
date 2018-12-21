@@ -40,8 +40,9 @@ Kevin, Carl, Kathryn, Noah, Chrissy, Haiqing, Rachel
 
 ### Agenda
 * schedule practice sessions 
-* Review webinar 2
-* Review webinar 1
+
+* [Webinar 1 work needed](https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22webinar+1%22)
+* [Webinar 2 work needed](https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22webinar+2%22)
 
 
 ### Timeline
