@@ -4,7 +4,6 @@ Attendees are asked to register in advance; the webinars will also be recorded a
 
 ## It’s Here! Linked Data in Action
 ### January 10th, 2019 1-2pm
-[REGISTER](https://ucsb.zoom.us/webinar/register/WN_KP8_HPNVSLaxEr66RqksRg)
 
 This webinar will show real world applications of linked data, emphasizing the benefits and impact linked data can have on the library user’s experience.  Using the examples we will also introduce essential linked data terminology and concepts, with a focus on ideas key to understanding the implications of linked data for library services.
  
