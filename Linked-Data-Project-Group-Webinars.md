@@ -3,7 +3,7 @@ The UC Libraries Linked Data project team is hosting two webinars to kick off th
 Attendees are asked to register in advance; the webinars will also be recorded and made available after the event.
 
 ## It’s Here! Linked Data in Action
-### January 10th, 2019
+### Held January 10th, 2019
 
 [RECORDING](https://vimeo.com/311282800)
 <br>[SLIDES](https://drive.google.com/file/d/1_OMKjPIifWLqB1BoUv3-1Ipmbmk4gRxc/view?usp=sharing)
@@ -13,7 +13,7 @@ This webinar will show real-world applications of linked data, emphasizing the b
 Presented by: Carl Stahmer, Director of Data and Digital Scholarship, University Library and Associate Professor for English, University of California, Davis
 
 ## It’s Everywhere! Current Linked Data Activity, UC and Beyond
-### January 16th, 2019 
+### Held January 16th, 2019 
 
 RECORDING (coming soon!)
 <br/>[SLIDES](https://drive.google.com/file/d/1nwJ0pPH3PTw5kDsgv8Io8fbhE7IIiOl0/view?usp=sharing)
