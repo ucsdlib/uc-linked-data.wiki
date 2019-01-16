@@ -1,6 +1,6 @@
-The UC Libraries Linked Data project team is hosting two webinars to kick off the new year! Join our presenters January 10th to find out more about why we think linked data is so interesting, and on January 16th to learn more about what your UC colleagues are doing with it.  These webinars are focused on showing current and near term applications of linked data and are geared towards a broad audience, so we’ll do our best to avoid unnecessary technical terminology, deep dives into technical details, and complicated infrastructure schematics as much as possible!  
+In January 2019, the UC Libraries Linked Data project team hosted two webinars to kick off the new year! While these live events are now in the past, you can view the recordings to find out more about why we think linked data is so interesting and to learn more about what our UC colleagues are doing with it. These webinars are focused on showing current and near term applications of linked data and are geared towards a broad audience, so we do our best to avoid unnecessary technical terminology, deep dives into technical details, and complicated infrastructure schematics as much as possible!
 
-Attendees are asked to register in advance; the webinars will also be recorded and made available after the event.
+The recordings, as well as slides for each webinar, are linked below.
 
 ## It’s Here! Linked Data in Action
 ### Held January 10th, 2019
