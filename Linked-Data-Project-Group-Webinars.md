@@ -13,8 +13,10 @@ This webinar will show real-world applications of linked data, emphasizing the b
 Presented by: Carl Stahmer, Director of Data and Digital Scholarship, University Library and Associate Professor for English, University of California, Davis
 
 ## It’s Everywhere! Current Linked Data Activity, UC and Beyond
-### January 16th, 2019 1-2pm
-[REGISTER](https://ucsb.zoom.us/webinar/register/WN_iqojA-WdS9mZf3YyksJgbw)
+### January 16th, 2019 
+
+RECORDING (coming soon!)
+<br/>[SLIDES](https://drive.google.com/file/d/1nwJ0pPH3PTw5kDsgv8Io8fbhE7IIiOl0/view?usp=sharing)
 
 This webinar will showcase current UC linked data projects, as well as some initiatives from the larger library community. We will explore linked data in connection with authority and identity management, metadata modeling and conversion, and future opportunities.
 
