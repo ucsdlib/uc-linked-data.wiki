@@ -12,7 +12,7 @@ Presented by: Carl Stahmer, Director of Data and Digital Scholarship, University
 
 ## It’s Everywhere! Current Linked Data Activity, UC and Beyond
 RECORDING (coming soon!)
-<br/>[SLIDES](https://drive.google.com/file/d/1nwJ0pPH3PTw5kDsgv8Io8fbhE7IIiOl0/view?usp=sharing)
+<br/>[SLIDES](https://drive.google.com/file/d/1nwJ0pPH3PTw5kDsgv8Io8fbhE7IIiOl0/view?usp=sharing) | [SLIDES WITH SPEAKER NOTES](https://drive.google.com/file/d/1SpdCes3KIsqykyCCgaS2CtZ8Z8Yskaa4/view?usp=sharing)
 
 This webinar showcases current UC linked data projects, as well as some initiatives from the larger library community. We also explore linked data in connection with authority and identity management, metadata modeling and conversion, and future opportunities.
 
