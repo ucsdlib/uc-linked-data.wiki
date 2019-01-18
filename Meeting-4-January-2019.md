@@ -36,7 +36,7 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Carl, Kathryn, Noah, Chrissy, Haiqing, Rachel
+Arwen, Kevin, Carl, Kathryn, Noah, Rachel, Haiqing
 
 ### Agenda
 * [Webinar 1 work needed](https://github.com/ucsdlib/uc-linked-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22webinar+1%22)
