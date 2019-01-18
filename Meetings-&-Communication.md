@@ -6,13 +6,13 @@
 - [Meeting 2018-12-14](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-14-December-2018)
 - [Meeting 2018-12-07](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-7-December-2018)
 - [Meeting 2018-11-30](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-30-November-2018)
-- Meeting 2018-11-23 - no meeting, day after Thanksgiving!
+- Meeting 2018-11-23 - no meeting, day after Thanksgiving
 - Meeting 2018-11-16 - canceled
 - [Meeting 2018-11-09](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-9-November-2018)
 - [Meeting 2018-11-02](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-2-November-2018)
 - [Meeting 2018-10-26](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-26-October-2018)
-- Meeting 2018-10-19 - canceled!
-- [Meeting 2018-10-12](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-12-October-2018)
+- Meeting 2018-10-19 - canceled
+- Meeting 2018-10-12 - canceled
 - [Meeting 2018-10-05](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-5-October-2018)
 - [Meeting 2018-09-28](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-28-Semptember-2018)
 - [Meeting 2018-09-14](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-14-Semptember-2018)
