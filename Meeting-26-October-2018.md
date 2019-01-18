@@ -36,7 +36,7 @@ Or Skype for Business (Lync):
 ---
 
 ## Attendees
-Kevin, Noah, Arwen, Chrissy
+Noah, Arwen, Chrissy, Kathryn, Rachel
 
 ## Agenda
 Github issues / Milestone: https://github.com/ucsdlib/uc-linked-data/milestone/4
