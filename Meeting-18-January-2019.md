@@ -39,7 +39,9 @@ Or Skype for Business (Lync):
 Arwen, Carl, Kathryn, Noah, Rachel, Haiqing, Chrissy, Kevin
 
 ### Agenda
-* 
+* Wrap up
+* UCOP website: https://libraries.universityofcalifornia.edu/doc/projects-and-groups
+
 
 
 
