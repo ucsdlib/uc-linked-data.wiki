@@ -1,7 +1,6 @@
 # UC Linked Data Project Group Meetings
 
 ## Meeting Agenda / Notes
-- [Meeting 2018-01-18](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-18-January-2019)
 - [Meeting 2018-01-11](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-11-January-2019)
 - [Meeting 2018-01-04](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-4-January-2019)
 - [Meeting 2018-12-21](https://github.com/ucsdlib/uc-linked-data/wiki/Meeting-21-December-2018)
